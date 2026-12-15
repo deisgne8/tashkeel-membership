@@ -1,0 +1,2145 @@
+/* Tashkeel membership: visual layer on the reference application */
+:root{--ink:#151515;--muted:#5c5b59;--line:#dededb;--paper:#fff;--soft:#f5f5f2;--green:#007d62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);font-size:15px;line-height:1.6}::selection{background:#b9e4d4;color:#111}button,input,select,textarea{font-family:inherit}button,a,summary{transition:background-color .2s,color .2s,border-color .2s}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #009973;outline-offset:3px}a{text-underline-offset:4px}.wrap{max-width:1320px;padding-left:48px;padding-right:48px}.header{background:#fff;border-bottom:1px solid #dfdfdd}.utility{border-bottom:1px solid #eaeae8}.utility .wrap{height:37px;display:flex;justify-content:flex-end;align-items:center;gap:24px}.utility a{font-size:11px;text-decoration:none;color:#515151}.utility a:hover{color:var(--green)}.utility-language{font-size:13px!important}.nav{min-height:90px;gap:32px}.logo{display:flex;align-items:center;flex-shrink:0;letter-spacing:0}.logo img{display:block;width:145px;height:auto}.navlinks{margin-left:auto;gap:32px;font-family:Georgia,'Times New Roman',serif;font-size:15px}.navlinks a:hover{color:var(--green)}button,.compare-link{border-color:#252525;font-size:13px;font-weight:500;letter-spacing:.01em;min-height:46px}button.primary,.primary{background:#008668;border-color:#008668;color:#fff}.primary:hover{background:#006b53;border-color:#006b53;color:#fff}.nav>.primary{padding:12px 20px}.crumb{padding-top:25px;color:#777;font-size:12px}.crumb a{text-decoration:none}.crumb span{padding:0 7px;color:#aaa}.hero{grid-template-columns:0.9fr 1.1fr;gap:7%;padding:34px 0 74px;min-height:510px}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(44px,5.4vw,76px);line-height:1.07;letter-spacing:-.035em;font-weight:400}.hero h1 em{font-weight:400;color:var(--green)}.hero p{font-size:17px;line-height:1.65;max-width:450px;margin:25px 0 30px}.hero-image{height:480px;object-fit:cover}.hero-meta{font-size:10px;letter-spacing:.14em;font-weight:600;color:#555;margin-bottom:28px}.hero-meta span{margin-left:20px;padding-left:20px;border-left:1px solid #aaa}.actions{gap:12px}.actions button,.compare-link{min-height:50px;padding:13px 21px}.compare-link:hover{background:#f3f5f3}.section{padding:82px 0;border-color:#e4e4e2}.section h2,.journeywrap h1,.drawer h2,.completion h1{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.025em;font-weight:400}.section h2{font-size:clamp(34px,3.6vw,49px)}.eyebrow{font-size:10px;letter-spacing:.14em;color:#007d62;margin-bottom:15px}.head{align-items:end;margin-bottom:30px}.head p{font-size:15px;line-height:1.7}.tabs{gap:8px;margin:28px 0 38px}.tabs button{border-color:#d3d5d2;padding:10px 14px;min-height:42px;background:#fff}.tabs button[aria-pressed=true]{background:#151515;border-color:#151515}.tabs button:hover{border-color:#008668}.group{margin:42px 0 58px}.grouphead{border-bottom:1px solid #222;padding-bottom:15px;margin-bottom:0}.grouphead h3{font-family:Georgia,'Times New Roman',serif;font-size:26px}.grid{gap:0}.membership{border:0;border-bottom:1px solid #d9dbd7;border-right:1px solid #d9dbd7;background:#fff}.membership:first-child{border-left:1px solid #d9dbd7}.cardbody,.basic-packages .cardbody{padding:28px}.cardbody .label{font-size:11px;color:#007d62;text-transform:uppercase;letter-spacing:.09em}.cardbody h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:25px;min-height:0}.cardbody .card-description{min-height:68px;color:#626260}.package-price{padding:23px 0 18px}.fee{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.025em;font-size:32px}.fee small{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.package-picker select,.package-fixed{border-color:#c8cbc8;min-height:48px}.membership .primary{width:100%}.membership h4{font-size:13px}.note{line-height:1.65}.quiet{background:#f5f6f3}.compare-controls{margin-top:28px}.comparison-scroll{border-color:#d5d9d5}.comparison-table th,.comparison-table td{border-color:#e1e3e0}.comparison-table thead th{background:#fff}.comparison-toggle:hover{background:#e1ebe6}.steps{gap:30px}.step{border-top:1px solid #1a1a1a;padding-top:22px}.step .num{font-family:Georgia,serif;color:#008668;font-size:28px}.step h3{font-family:Georgia,serif;font-size:24px}.faq details{border-color:#d9dbd7}.faq summary{font-family:Georgia,serif;font-size:19px}.help p{margin-top:18px}.help .actions{align-content:center}.footer{background:#171917;color:#fff;padding:55px 0}.footer .footer-inner{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;align-items:start}.footer-logo{width:140px;filter:invert(1);margin-bottom:15px}.footer p{color:#c4c8c4;font-size:13px;line-height:1.75;margin:12px 0}.footer a{color:#fff;font-size:13px}.footer strong{font-family:Georgia,serif;font-size:18px;font-weight:400}.journeywrap{max-width:1250px;padding-top:35px}.journeywrap h1{font-size:clamp(36px,4vw,52px)}.progress i{background:#008668}.journeysteps button.current{background:#202420;border-color:#202420}.journeysummary{background:#f5f6f3!important;border-color:#e0e5e1!important}.drawer{box-shadow:-12px 0 40px rgba(0,0,0,.12)}.drawerhead{border-color:#ddd}.drawer .primary{background:#008668;border-color:#008668}.status-note{color:#805a19}input,select,textarea{border-radius:0}input:focus,select:focus,textarea:focus{border-color:#008668}details summary{cursor:pointer}
+@media(max-width:900px){.wrap{padding-left:28px;padding-right:28px}.navlinks{gap:15px}.nav{gap:16px}.logo img{width:120px}.hero{min-height:0;gap:28px}.hero-image{height:370px}.section{padding:65px 0}.cardbody,.basic-packages .cardbody{padding:22px}}
+@media(max-width:700px){.utility .wrap{justify-content:center;gap:18px}.utility a:nth-child(2),.utility a:nth-child(3){display:none}.nav{min-height:73px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}.logo img{width:115px}.navlinks{order:3;width:100%;justify-content:space-between;margin:0;padding:7px 0 0;gap:8px;font-size:13px}.nav>.primary{margin-left:auto;font-size:11px;min-height:39px;padding:9px 12px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:25px 0 48px}.hero h1{font-size:clamp(42px,10vw,62px)}.hero-image{height:280px;max-height:none}.hero p{font-size:16px}.hero-meta{margin-bottom:20px}.section{padding:55px 0}.head{display:block}.head p{margin-top:15px}.membership{border-left:1px solid #d9dbd7}.cardbody .card-description{min-height:0}.footer .footer-inner{grid-template-columns:1fr;gap:25px}.footer{padding:45px 0}.footer p{margin:8px 0}.journeysteps button{min-width:85px}}
+@media(max-width:400px){.wrap{padding-left:20px;padding-right:20px}.navlinks{font-size:12px}.hero-meta span{margin-left:10px;padding-left:10px}.hero-image{height:230px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Shared Tashkeel website identity */
+@font-face{font-family:TashkeelFrutiger;src:url('assets/fonts/FrutigerLTW20-45Light.woff') format('woff');font-weight:300;font-display:swap}
+@font-face{font-family:TashkeelFrutiger;src:url('assets/fonts/FrutigerLTW20-55Roman.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:TashkeelFrutiger;src:url('assets/fonts/FrutigerLTW20-55Roman.woff') format('woff');font-weight:600;font-display:swap}
+@font-face{font-family:TashkeelFresco;src:url('assets/fonts/FrescoPro-Normal.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:TashkeelFresco;src:url('assets/fonts/FrescoPro-Bold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--ink:#000;--muted:#555;--line:#e5e5e5;--soft:#f7f7f7;--green:#009973}
+body,button,input,select,textarea{font-family:TashkeelFrutiger,'Helvetica Neue',Helvetica,Arial,sans-serif}body{color:#000}.header{border-bottom:0}.site-header{display:grid;grid-template-columns:247px 1fr;min-height:98px;background:#fff}.site-header .logo{padding:13px 38px;border-right:1px solid #eee}.site-header .logo img{width:165px;max-width:100%}.site-nav{min-width:0}.site-utility{min-height:49px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:0 16px}.site-utility nav,.site-tools{display:flex;align-items:center;gap:20px}.site-utility a,.site-tools span{font-size:12px;color:#222;text-decoration:none;white-space:nowrap}.site-tools{gap:7px}.site-tools a:nth-last-child(2){margin-left:17px}.site-tools a:last-child{margin-left:12px}.site-primary{display:flex;align-items:center;gap:20px;min-height:49px;padding:0 30px;font-family:TashkeelFresco,Georgia,serif}.site-primary a{font-size:15px;color:#000;text-decoration:none;border-bottom:2px solid transparent;line-height:46px;white-space:nowrap}.site-primary a:hover,.site-primary a.active{border-bottom-color:#3299cf}.portal-nav{border-top:1px solid #eee;border-bottom:1px solid #e5e5e5;background:#fafafa}.portal-nav .wrap{min-height:53px;display:flex;align-items:center;gap:30px}.portal-nav a{font-size:13px;text-decoration:none;color:#333}.portal-nav a:hover{text-decoration:underline}.portal-nav button{margin-left:auto;min-height:34px;padding:7px 15px;font-family:TashkeelFresco,Georgia,serif}.hero h1,.section h2,.journeywrap h1,.drawer h2,.completion h1{font-family:TashkeelFrutiger,'Helvetica Neue',Arial,sans-serif;letter-spacing:0;font-weight:400}.hero h1{font-size:clamp(40px,4.3vw,60px);line-height:1.12}.hero p,.head p,.groupintro,.step p,.help p{font-family:TashkeelFresco,Georgia,serif;color:#171717;font-size:16px}.hero-meta{color:#68635f;letter-spacing:.08em}.section h2{font-size:clamp(32px,3.1vw,42px)}.grouphead h3,.cardbody h3,.step h3,.faq summary{font-family:TashkeelFresco,Georgia,serif}.cardbody .card-description{font-family:TashkeelFresco,Georgia,serif;color:#333;font-size:15px}.cardbody .label,.eyebrow{color:#666;letter-spacing:.08em}.fee{font-family:TashkeelFrutiger,'Helvetica Neue',Arial,sans-serif}.fee small{font-family:TashkeelFrutiger,'Helvetica Neue',Arial,sans-serif}.primary,button.primary{background:#000;border-color:#000}.primary:hover,button.primary:hover{background:#333;border-color:#333}.tabs button:hover{border-color:#777}.progress i{background:#000}.drawer .primary{background:#000;border-color:#000}.footer{background:#000;color:#fff;padding:55px 0 30px;font-family:TashkeelFresco,Georgia,serif}.footer .footer-inner{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:35px}.footer h2{font-family:TashkeelFrutiger,'Helvetica Neue',Arial,sans-serif;font-size:26px;font-weight:400;margin:0}.footer strong{font-family:TashkeelFresco,Georgia,serif;font-size:15px;font-weight:700}.footer p,.footer a{font-family:TashkeelFresco,Georgia,serif;color:#fff;font-size:14px}.footer p{margin:10px 0 22px}.footer-credit{margin-top:28px;font-family:TashkeelFresco,Georgia,serif;font-size:13px;color:#ddd}.footer-credit a{font-size:13px;color:#ddd}
+@media(max-width:1150px){.site-header{grid-template-columns:190px 1fr}.site-header .logo{padding:16px 25px}.site-utility nav,.site-tools{gap:11px}.site-utility a,.site-tools span{font-size:11px}.site-primary{gap:15px;padding:0 20px}}
+@media(max-width:850px){.site-header{grid-template-columns:150px 1fr}.site-header .logo{padding:15px 20px}.site-utility nav a:nth-child(n+4){display:none}.site-primary{overflow-x:auto;gap:17px}.site-primary a{font-size:14px}.footer .footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.site-header{display:block}.site-header .logo{height:75px;padding:10px 20px;border-right:0}.site-header .logo img{width:125px}.site-utility{min-height:38px;padding:0 20px}.site-utility nav a:nth-child(n+3){display:none}.site-tools a:last-child{display:none}.site-primary{padding:0 20px;min-height:43px}.site-primary a{line-height:40px}.portal-nav .wrap{gap:18px;overflow-x:auto;min-height:47px}.portal-nav a{white-space:nowrap;font-size:12px}.portal-nav button{display:none}.footer .footer-inner{grid-template-columns:1fr 1fr;gap:24px}.footer-title{grid-column:1/-1}.footer h2{font-size:24px}}
+/* Keep the footer credit together across the portal and programme page. */
+.footer .footer-credit{display:block}
+
+/* Tashkeel-style outlined actions; application entry and submission stay prominent. */
+button.primary:not(.application-action), .drawer button.primary:not(.application-action), .compare-link {
+  background: transparent;
+  border: 1px solid #bab0a5;
+  color: #000;
+  font-family: TashkeelFresco, Georgia, serif;
+  font-weight: 400;
+}
+button.primary:not(.application-action):hover, .drawer button.primary:not(.application-action):hover, .compare-link:hover {
+  background: #f2f1ef;
+  border-color: #7d7672;
+  color: #000;
+}
+button.application-action, .drawer button.application-action {
+  background: #000;
+  border: 1px solid #000;
+  color: #fff;
+  font-family: TashkeelFresco, Georgia, serif;
+  font-weight: 400;
+}
+button.application-action:hover, .drawer button.application-action:hover {
+  background: #333;
+  border-color: #333;
+  color: #fff;
+}
+
+/* Secondary actions share the site's outlined button treatment. */
+.actions button:not(.application-action),
+.comparison-actions button:not(.application-action),
+.formnav button:not(.application-action),
+.drawerContent button:not(.application-action):not(.backlink),
+#drawerContent button:not(.application-action):not(.backlink) {
+  background: transparent;
+  border: 1px solid #bab0a5;
+  color: #000;
+  font-family: TashkeelFresco, Georgia, serif;
+  font-weight: 400;
+}
+.actions button:not(.application-action):hover,
+.comparison-actions button:not(.application-action):hover,
+.formnav button:not(.application-action):hover,
+#drawerContent button:not(.application-action):not(.backlink):hover {
+  background: #f2f1ef;
+  border-color: #7d7672;
+  color: #000;
+}
+
+/* Consistent form, filter and detail states across membership journeys. */
+.journeysteps button.current { background: #000; border-color: #000; color: #fff; }
+.journeysteps button:disabled { color: #595959; background: #f7f7f7; border-color: #dedede; cursor: not-allowed; }
+.journeyForm input, .journeyForm select, .journeyForm textarea,
+#journeyForm input:not([type=checkbox]):not([type=file]), #journeyForm select, #journeyForm textarea,
+#drawerContent input:not([type=checkbox]):not([type=file]), #drawerContent select, #drawerContent textarea {
+  border-color: #bab0a5;
+  border-radius: 0;
+}
+.cardactions button { font-family: TashkeelFrutiger, 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #000; }
+.cardactions button:hover { color: #555; }
+
+/* Pricing cards: separated plan panels, with package selection above the benefits. */
+#memberships .grouphead { border-bottom: 0; margin-bottom: 20px; padding-bottom: 0; }
+#memberships .grouphead h3 { font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 24px; }
+#memberships .grid, #parentCards.grid { gap: 18px; align-items: stretch; }
+#memberships .membership, #parentCards .membership,
+#memberships .membership:first-child, #parentCards .membership:first-child {
+  border: 1px solid #dededb;
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+}
+#memberships .cardbody, #parentCards .cardbody, #memberships .basic-packages .cardbody {
+  padding: 28px;
+}
+#memberships .cardbody .label, #parentCards .cardbody .label {
+  color: #77716c;
+  font-size: 11px;
+  letter-spacing: .06em;
+  margin-bottom: 10px;
+}
+#memberships .cardbody h3, #parentCards .cardbody h3 {
+  font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif;
+  font-size: 23px;
+  line-height: 1.2;
+  min-height: 0;
+}
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description {
+  font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+  min-height: 64px;
+}
+#memberships .package-price, #parentCards .package-price {
+  padding: 22px 0 18px;
+  margin-bottom: 17px;
+  border-bottom: 1px solid #e9e9e7;
+}
+#memberships .fee, #parentCards .fee { font-size: clamp(27px, 2.5vw, 36px); line-height: 1.1; }
+#memberships .fee small, #parentCards .fee small { margin-top: 8px; font-size: 12px; line-height: 1.45; }
+#memberships .package-picker, #parentCards .package-picker { color: #5b5b59; font-size: 12px; font-weight: 600; }
+#memberships .package-picker select, #memberships .package-fixed,
+#parentCards .package-picker select, #parentCards .package-fixed {
+  min-height: 44px;
+  border: 1px solid #dededb;
+  border-radius: 6px;
+  background-color: #fff;
+  padding: 10px 12px;
+  color: #1d1d1d;
+}
+#memberships .card-apply, #parentCards .card-apply {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 6px;
+  margin: 2px 0 22px;
+}
+#memberships .package-benefits, #parentCards .package-benefits { border-top: 1px solid #e9e9e7; padding-top: 20px; }
+#memberships .package-benefits h4, #parentCards .package-benefits h4 { font-size: 13px; margin-top: 0; }
+#memberships .cardactions, #parentCards .cardactions { margin-top: auto; }
+@media(max-width:700px) {
+  #memberships .grid, #parentCards.grid { gap: 14px; }
+  #memberships .cardbody, #parentCards .cardbody, #memberships .basic-packages .cardbody { padding: 24px; }
+  #memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 0; }
+}
+
+/* Header and footer dimensions follow the Tashkeel site. */
+.site-header { grid-template-columns: 25.85% minmax(0, 1fr); min-height: 160px; }
+.site-header .logo { padding: 20px 16%; justify-content: center; }
+.site-header .logo img { width: 250px; }
+.site-utility { min-height: 80px; padding: 0 16px; }
+.site-utility nav { gap: 23px; }
+.site-utility a, .site-tools span { font-size: 15px; }
+.site-tools { gap: 5px; }
+.site-tools a:nth-last-child(2) { margin-left: 22px; }
+.cart-link { display: inline-flex; gap: 5px; align-items: center; }
+.site-primary { min-height: 80px; padding: 0 30px; gap: 24px; }
+.site-primary > a, .workshops-menu > a { font-size: 18px; line-height: 76px; }
+.workshops-menu { position: relative; }
+.workshops-menu > a { display: block; color: #000; text-decoration: none; white-space: nowrap; }
+.nav-chevron { display: inline-block; width: 8px; height: 8px; margin: 0 2px 3px 7px; border-right: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg); }
+.workshops-submenu { display: none; position: absolute; top: 100%; left: 0; z-index: 10; min-width: 150px; background: #000; padding: 8px 0; }
+.workshops-menu:hover .workshops-submenu, .workshops-menu:focus-within .workshops-submenu { display: block; }
+.workshops-submenu a { display: block; padding: 9px 16px; font: 14px TashkeelFrutiger, sans-serif; color: #fff; text-decoration: none; }
+.workshops-submenu a:hover { background: #333; }
+.site-search { display: flex; align-items: center; margin-left: auto; position: relative; }
+.site-search input { position: absolute; right: 36px; width: 0; opacity: 0; pointer-events: none; padding: 7px; border: 1px solid #bbb; background: #fff; }
+.site-search:focus-within input { width: 190px; opacity: 1; pointer-events: auto; }
+.site-search button { display: grid; place-items: center; min-height: 0; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: #e5e5e5; color: #fff; }
+.site-search button:hover { background: #bcbcbc; color: #fff; }
+.footer { padding: 0 0 70px; min-height: 400px; }
+.footer-heading { border-bottom: 1px solid #343434; padding: 23px 20px; }
+.footer-heading h2 { margin: 0; display: flex; align-items: center; gap: 12px; font: 24px TashkeelFresco, Georgia, serif; color: #fff; }
+.footer-diamond { width: 13px; height: 13px; background: #fff; transform: rotate(45deg); flex: none; }
+.footer-content { display: grid; grid-template-columns: 25% 26% 1fr; padding: 28px 15px 0; gap: 0; }
+.footer-content p, .footer-content a, .footer-content strong { font: 17px/1.55 TashkeelFresco, Georgia, serif; color: #fff; }
+.footer-content strong { font-weight: 700; }
+.footer-content p { margin: 0 0 25px; }
+.footer-credit { margin: 8px 15px 0; font: italic 14px TashkeelFresco, Georgia, serif; }
+.footer-credit a { font: inherit; color: #fff; }
+@media(max-width:1250px) {
+  .site-header { grid-template-columns: 20% minmax(0, 1fr); min-height: 100px; }
+  .site-header .logo { padding: 14px 14%; }
+  .site-utility, .site-primary { min-height: 50px; }
+  .site-utility nav { gap: 14px; }
+  .site-utility a, .site-tools span { font-size: 12px; }
+  .site-primary { gap: 18px; padding: 0 20px; }
+  .site-primary > a, .workshops-menu > a { font-size: 15px; line-height: 48px; }
+}
+@media(max-width:850px) {
+  .site-header { grid-template-columns: 150px minmax(0,1fr); }
+  .site-header .logo { padding: 14px 20px; }
+  .site-primary { overflow-x: auto; }
+  .site-search { position: sticky; right: 0; background: #fff; }
+  .footer-content { grid-template-columns: 1fr 1fr; gap: 22px; }
+}
+@media(max-width:600px) {
+  .site-header { display: block; }
+  .site-header .logo { height: 75px; justify-content: flex-start; padding: 10px 20px; }
+  .site-utility { min-height: 38px; }
+  .site-primary { min-height: 43px; }
+  .site-primary > a, .workshops-menu > a { font-size: 14px; line-height: 40px; }
+  .site-search { min-width: 28px; }
+  .footer-heading { padding: 20px; }
+  .footer-content { grid-template-columns: 1fr; gap: 8px; padding: 24px 20px 0; }
+  .footer-content p, .footer-content a, .footer-content strong { font-size: 16px; }
+  .footer-credit { margin: 12px 20px 0; }
+}
+
+/* Keep the full site navigation available at narrower widths. */
+@media(max-width:850px) {
+  .site-utility nav a:nth-child(n) { display: inline; }
+  .site-utility nav { min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+  .site-tools { flex: none; }
+}
+@media(max-width:600px) {
+  .site-utility { flex-wrap: wrap; align-items: center; padding: 0 20px; gap: 0; }
+  .site-utility nav { order: 2; flex: 0 0 100%; min-height: 38px; }
+  .site-tools { order: 1; min-height: 34px; margin-left: auto; }
+  .site-tools a:last-child { display: inline-flex; }
+  .site-primary { scrollbar-width: thin; }
+}
+@media(max-width:600px) {
+  .site-header .logo img { width: 125px; max-height: 55px; object-fit: contain; }
+  .site-search { position: relative; }
+}
+
+/* Mobile forms: keep the task first and avoid automatic zoom on text entry. */
+@media (max-width: 800px) {
+  .journeygrid .journeysummary { grid-row: auto; }
+}
+@media (max-width: 600px) {
+  input:not([type=checkbox]):not([type=radio]), select, textarea { font-size: 16px; }
+  #journeyForm input:not([type=checkbox]):not([type=radio]),
+  #journeyForm select, #journeyForm textarea,
+  #drawerContent input:not([type=checkbox]):not([type=radio]),
+  #drawerContent select, #drawerContent textarea { min-height: 44px; max-width: 100%; }
+  #journeyForm textarea, #drawerContent textarea { min-height: 90px; }
+  .journeysteps button { min-height: 44px; }
+  .comparison-scroll, .rates-wrap { -webkit-overflow-scrolling: touch; }
+}
+
+/* Image-led membership banner, following Tashkeel's full-width feature treatment. */
+.membership-breadcrumb { border-bottom: 1px solid #eee; background: #fff; }
+.membership-breadcrumb .crumb { max-width: none; padding: 16px 30px; font-size: 12px; }
+.membership-hero { position: relative; min-height: min(620px, 45vw); background: #292a28; overflow: hidden; }
+.membership-hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; }
+.membership-hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.56) 34%, rgba(0,0,0,.12) 70%, rgba(0,0,0,.05) 100%); pointer-events: none; }
+.membership-hero-inner { position: relative; z-index: 1; min-height: inherit; padding: 25px 48px 48px; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; color: #fff; }
+.membership-hero-category { display: flex; align-items: center; gap: 12px; font: 20px TashkeelFresco, Georgia, serif; }
+.membership-hero-category span { width: 12px; height: 12px; background: #fff; transform: rotate(45deg); }
+.membership-hero-copy { max-width: 580px; padding-top: 95px; }
+.membership-hero h1 { margin: 0; color: #fff; font: 400 clamp(38px,4.4vw,62px)/1.1 TashkeelFrutiger,'Helvetica Neue',sans-serif; letter-spacing: 0; }
+.membership-hero p { margin: 18px 0 25px; max-width: 490px; color: #fff; font: 18px/1.55 TashkeelFresco,Georgia,serif; }
+.membership-hero .actions { gap: 12px; }
+.membership-hero .actions button.primary, .membership-hero .compare-link { border: 1px solid rgba(255,255,255,.9); background: rgba(0,0,0,.25); color: #fff; font-family: TashkeelFresco,Georgia,serif; }
+.membership-hero .actions button.primary:hover, .membership-hero .compare-link:hover { background: #fff; color: #000; border-color: #fff; }
+@media(max-width:700px) {
+  .membership-breadcrumb .crumb { padding: 14px 20px; }
+  .membership-hero { min-height: 590px; }
+  .membership-hero-image { object-position: 63% center; }
+  .membership-hero-shade { background: linear-gradient(0deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.63) 40%,rgba(0,0,0,.12) 85%); }
+  .membership-hero-inner { padding: 22px 20px 30px; }
+  .membership-hero-category { font-size: 17px; }
+  .membership-hero-copy { padding-top: 150px; }
+  .membership-hero h1 { font-size: clamp(36px,10vw,48px); }
+  .membership-hero p { font-size: 16px; margin: 16px 0 22px; }
+  .membership-hero .actions button, .membership-hero .actions a { min-height: 46px; }
+}
+
+/* Shared centered page width and balanced gutters. */
+:root { --page-width: 1320px; --page-gutter: 48px; }
+.wrap { width: min(100%, var(--page-width)); max-width: var(--page-width); margin-inline: auto; padding-inline: var(--page-gutter); }
+.site-header, .portal-nav .wrap, .membership-breadcrumb .crumb, .membership-hero, .footer-heading, .footer-content, .footer-credit {
+  width: min(100%, var(--page-width));
+  max-width: var(--page-width);
+  margin-inline: auto;
+}
+.site-header { padding-inline: var(--page-gutter); }
+.site-header .logo { border-left: 1px solid #eee; }
+.membership-breadcrumb .crumb { padding-inline: var(--page-gutter); }
+.membership-hero-inner { padding-left: var(--page-gutter); padding-right: var(--page-gutter); }
+.footer-heading, .footer-content { padding-left: var(--page-gutter); padding-right: var(--page-gutter); }
+.footer-credit { padding-inline: var(--page-gutter); }
+@media(max-width:900px) { :root { --page-gutter: 28px; } }
+@media(max-width:600px) { :root { --page-gutter: 20px; } }
+
+/* Consistent 150px desktop margins, with usable matching mobile gutters. */
+:root { --page-gutter: 150px; }
+.wrap, .site-header, .portal-nav .wrap, .membership-breadcrumb .crumb,
+.membership-hero, .footer-heading, .footer-content, .footer-credit {
+  width: calc(100% - 2 * var(--page-gutter));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+.membership-hero-inner { padding-inline: 0; }
+.site-header .logo { border-left: 0; }
+@media (max-width: 900px) { :root { --page-gutter: 28px; } }
+@media (max-width: 600px) { :root { --page-gutter: 20px; } }
+
+/* Keep the full navigation inside the 150px desktop margins on laptop screens. */
+@media (min-width: 901px) and (max-width: 1450px) {
+  .site-header { grid-template-columns: 150px minmax(0, 1fr); }
+  .site-header .logo { padding: 14px 20px; }
+  .site-utility nav { min-width: 0; overflow-x: auto; scrollbar-width: thin; gap: 14px; }
+  .site-utility { gap: 12px; }
+  .site-tools { flex: none; }
+  .site-primary { overflow-x: auto; scrollbar-width: thin; }
+  .site-primary > a, .workshops-menu { flex-shrink: 0; }
+}
+.step .num { font-family: TashkeelFresco, Georgia, serif; }
+
+/* Match Tashkeel's button hover: a linear transition to the warm grey fill. */
+button.primary, .compare-link, .actions button, .comparison-actions button,
+.formnav button, #drawerContent button:not(.backlink) {
+  transition: background-color .2s linear, border-color .2s linear, color .2s linear;
+}
+@media (hover: hover) {
+  button.primary:not(:disabled):hover,
+  .drawer button.primary:not(:disabled):hover,
+  .compare-link:hover,
+  .actions button:not(:disabled):hover,
+  .comparison-actions button:not(:disabled):hover,
+  .formnav button:not(:disabled):hover,
+  #drawerContent button:not(.backlink):not(:disabled):hover,
+  .membership-hero .actions button.primary:hover,
+  .membership-hero .compare-link:hover {
+    background-color: #bab0a5;
+    border-color: #bab0a5;
+    color: #fff;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button.primary, .compare-link, .actions button, .comparison-actions button,
+  .formnav button, #drawerContent button:not(.backlink) { transition: none; }
+}
+
+/* Keep the banner content comfortably inset from the image edges. */
+.membership-hero-inner { padding-inline: 48px; }
+@media (max-width: 700px) {
+  .membership-hero-inner { padding-inline: 24px; }
+}
+
+/* Membership comparison: a finished extension of the pricing-card system. */
+#compare.quiet { background: #f7f7f5; }
+#compare .head { align-items: end; margin-bottom: 34px; }
+#compare .head h2 { font-size: clamp(36px, 3.3vw, 48px); }
+#compare .head p { max-width: 430px; line-height: 1.65; }
+#compare .compare-controls { align-items: center; gap: 18px; margin: 0 0 26px; }
+#compare .compare-controls label { color: #3f3d3b; font-size: 13px; }
+#compare .compare-controls select { min-width: 310px; min-height: 48px; padding: 10px 14px; border: 1px solid #c8c3bd; background: #fff; color: #111; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; }
+#compare .comparison-scroll { border: 1px solid #dededb; border-radius: 14px; overflow: auto; background: #fff; }
+#compare .comparison-table { background: #fff; font-size: 14px; }
+#compare .comparison-table th, #compare .comparison-table td { padding: 22px 20px; border-color: #ecebe8; vertical-align: top; }
+#compare .comparison-table thead th { padding-top: 27px; padding-bottom: 25px; background: #fff; color: #111; font: 400 20px/1.25 TashkeelFrutiger, 'Helvetica Neue', sans-serif; }
+#compare .comparison-table thead th:first-child { color: #706c67; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+#compare .comparison-table tbody th[scope=row] { background: #fafaf9; color: #55514d; font-size: 12px; font-weight: 600; }
+#compare .comparison-table td { color: #343332; line-height: 1.55; }
+#compare .comparison-table td select { min-height: 45px; border: 1px solid #d5d2cd; border-radius: 5px; padding: 9px 11px; background: #fff; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; color: #222; }
+#compare .comparison-price { display: block; color: #000; font: 400 25px/1.15 TashkeelFrutiger, 'Helvetica Neue', sans-serif; white-space: nowrap; }
+#compare .comparison-table td small { display: block; margin-top: 8px; color: #625f5b; font-size: 12px; }
+#compare .comparison-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#compare .comparison-actions button { min-height: 42px; padding: 9px 14px; border-radius: 3px; }
+#compare .comparison-section-heading th { background: #f7f7f5; padding: 0; }
+#compare .comparison-toggle { min-height: 58px; padding: 16px 20px; color: #181818; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 14px; }
+#compare .comparison-toggle:hover { background: #eeedea; }
+#compare .comparison-toggle-icon { color: #7d7672; }
+#compare .comparison-table + .comparison-table { border-top: 18px solid #f7f7f5; }
+#compare .note { margin-top: 18px; color: #66625e; line-height: 1.6; }
+@media(max-width:800px) {
+  #compare .compare-controls { display: block; }
+  #compare .compare-controls select { min-width: 0; width: 100%; }
+  #compare .comparison-table th, #compare .comparison-table td { padding: 17px 14px; }
+  #compare .comparison-table thead th { font-size: 17px; }
+  #compare .comparison-price { font-size: 21px; }
+  #compare .comparison-toggle { padding: 15px 14px; }
+}
+
+/* Dark comparison section with the light table retained for readability. */
+#compare.quiet { background: #000; color: #fff; }
+#compare .eyebrow, #compare .head h2, #compare .head p,
+#compare .compare-controls label, #compare > .wrap > .note,
+#compare .compare-mobile-hint { color: #fff; }
+#compare > .wrap > .note, #compare .compare-mobile-hint { color: #d1d1d1; }
+#compare .comparison-table, #compare .comparison-heading { color: #111; }
+
+/* Dark pricing panels inspired by the supplied reference. */
+#memberships { background: #111; color: #fff; border-color: #111; }
+#memberships .eyebrow, #memberships .head h2, #memberships .head p,
+#memberships .grouphead h3, #memberships .grouphead span,
+#memberships .groupintro, #memberships > .wrap > .note { color: #e6e6e6; }
+#memberships .tabs button { background: transparent; color: #e5e5e5; border-color: #555; }
+#memberships .tabs button:hover { background: #292929; border-color: #aaa; }
+#memberships .tabs button[aria-pressed=true] { background: #fff; color: #111; border-color: #fff; }
+#memberships .membership, #memberships .membership:first-child,
+#parentCards .membership, #parentCards .membership:first-child {
+  background: #111;
+  border-color: #414141;
+  color: #f5f5f5;
+}
+#memberships .cardbody h3, #parentCards .cardbody h3,
+#memberships .fee, #parentCards .fee,
+#memberships .package-benefits h4, #parentCards .package-benefits h4 { color: #fff; }
+#memberships .cardbody .label, #parentCards .cardbody .label { color: #bdbdbd; }
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description,
+#memberships .fee small, #parentCards .fee small,
+#memberships .package-picker, #parentCards .package-picker,
+#memberships .package-note, #parentCards .package-note { color: #c8c8c8; }
+#memberships .package-price, #parentCards .package-price,
+#memberships .package-benefits, #parentCards .package-benefits,
+#memberships .cardactions, #parentCards .cardactions { border-color: #383838; }
+#memberships .package-picker select, #memberships .package-fixed,
+#parentCards .package-picker select, #parentCards .package-fixed {
+  background-color: #191919; color: #f5f5f5; border-color: #555;
+  color-scheme: dark;
+}
+#memberships .benefit, #parentCards .benefit { color: #e8e8e8; }
+#memberships .benefit svg, #parentCards .benefit svg { color: #d8d8d8; }
+#memberships .status-note, #parentCards .status-note { color: #e8cf98; }
+#memberships .cardactions button, #parentCards .cardactions button { color: #eee; }
+#memberships .cardactions button:hover, #parentCards .cardactions button:hover { color: #fff; }
+#memberships .card-apply.application-action, #parentCards .card-apply.application-action {
+  background: #f3f3f3; color: #111; border-color: #f3f3f3;
+}
+@media (hover:hover) {
+  #memberships .card-apply.application-action:hover, #parentCards .card-apply.application-action:hover {
+    background: #bab0a5; color: #111; border-color: #bab0a5;
+  }
+}
+
+/* Contact call to action, based on the supplied Tashkeel reference. */
+#home > .section.quiet:has(.help) { background: #000; color: #fff; border-color: #000; padding-block: 78px; }
+.help { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; }
+.help .eyebrow { color: #aaa; letter-spacing: .14em; font-size: 11px; }
+.help h2 { color: #fff; font-size: clamp(32px, 3vw, 42px); }
+.help p { color: #bdbdbd; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 15px; margin-top: 18px; }
+.help .actions { display: flex; justify-content: flex-end; gap: 12px; margin: 0; }
+.help .actions button { min-width: 165px; min-height: 54px; padding: 14px 20px; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+#home .help .actions button.primary { background: #fff; border-color: #fff; color: #111; }
+#home .help .actions button:not(.primary) { background: transparent; border-color: #777; color: #fff; }
+@media (hover:hover) {
+  #home .help .actions button:hover { background: #bab0a5; border-color: #bab0a5; color: #111; }
+}
+@media(max-width:700px) {
+  #home > .section.quiet:has(.help) { padding-block: 55px; }
+  .help { grid-template-columns: 1fr; gap: 28px; }
+  .help .actions { justify-content: flex-start; flex-wrap: wrap; }
+  .help .actions button { flex: 1 1 160px; }
+}
+
+/* Shop-inspired hero: centered copy over a full-bleed photograph. */
+.membership-hero { min-height: clamp(480px, 44vw, 650px); }
+.membership-hero-shade { background: rgba(0,0,0,.52); }
+.membership-hero-inner { justify-content: center; align-items: center; text-align: center; padding: 48px; }
+.membership-hero-category { display: block; font-family: TashkeelFrutiger,'Helvetica Neue',sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.membership-hero-category span { display: block; width: 28px; height: 2px; margin: 0 auto 22px; transform: none; }
+.membership-hero-copy { max-width: 850px; padding: 0; }
+.membership-hero h1 { margin-top: 22px; font-size: clamp(40px,4.5vw,64px); line-height: 1.1; }
+.membership-hero p { margin: 18px auto 28px; max-width: 620px; }
+.membership-hero .actions { justify-content: center; }
+.membership-hero .actions button.primary, .membership-hero .compare-link { min-width: 190px; background: #fff; border-color: #fff; color: #111; font-family: TashkeelFrutiger,'Helvetica Neue',sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.membership-hero .compare-link { background: transparent; color: #fff; }
+@media (hover:hover) {
+  .membership-hero .actions button.primary:hover, .membership-hero .compare-link:hover { background: #bab0a5; border-color: #bab0a5; color: #111; }
+}
+@media(max-width:700px) {
+  .membership-hero { min-height: 550px; }
+  .membership-hero-shade { background: rgba(0,0,0,.58); }
+  .membership-hero-inner { padding: 42px 24px; }
+  .membership-hero h1 { font-size: clamp(36px,9vw,48px); }
+  .membership-hero p { max-width: 440px; font-size: 16px; }
+  .membership-hero .actions { gap: 10px; }
+}
+
+/* Light backdrop around the dark membership pricing cards. */
+#memberships { background: #fff; color: #111; border-color: #e5e5e5; }
+#memberships .eyebrow { color: #666; }
+#memberships .head h2, #memberships .head p, #memberships .grouphead h3 { color: #111; }
+#memberships .grouphead span, #memberships .groupintro, #memberships > .wrap > .note { color: #595959; }
+#memberships .tabs button { background: #fff; color: #222; border-color: #d3d5d2; }
+#memberships .tabs button:hover { background: #f2f1ef; border-color: #7d7672; }
+#memberships .tabs button[aria-pressed=true] { background: #111; color: #fff; border-color: #111; }
+
+/* Membership category toolbar, inspired by the shop's filter bar. */
+#memberships .tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin: 28px 0 38px;
+  border: 1px solid #cecece;
+  background: #f6f6f6;
+  scrollbar-width: thin;
+}
+#memberships .tabs button {
+  flex: 0 0 auto;
+  min-height: 50px;
+  padding: 12px 20px;
+  border: 0;
+  border-right: 1px solid #cecece;
+  border-radius: 0;
+  background: transparent;
+  color: #454545;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+#memberships .tabs button:hover { background: #eaeaea; color: #111; }
+#memberships .tabs button[aria-pressed=true] {
+  background: #e7e7e7;
+  color: #111;
+  box-shadow: inset 0 -2px #111;
+}
+#memberships .tabs button:focus-visible { outline-offset: -4px; }
+@media (max-width: 800px) {
+  #memberships .tabs { margin: 24px 0 30px; }
+  #memberships .tabs button { padding: 12px 16px; }
+}
+
+/* Clearer, more compact category navigation. */
+#memberships .tabs button { font-size: 12px; letter-spacing: .045em; }
+#memberships .tabs button[aria-pressed=true] {
+  background: #dedede;
+  box-shadow: inset 0 -3px #111;
+}
+@media (max-width: 800px) {
+  #memberships .tabs {
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+  #memberships .tabs button { scroll-snap-align: start; }
+}
+
+/* Light membership cards across category and parent packages. */
+#memberships .membership, #memberships .membership:first-child,
+#parentCards .membership, #parentCards .membership:first-child {
+  background: #fff; border-color: #d8d8d8; color: #111;
+}
+#memberships .cardbody h3, #parentCards .cardbody h3,
+#memberships .fee, #parentCards .fee,
+#memberships .package-benefits h4, #parentCards .package-benefits h4 { color: #111; }
+#memberships .cardbody .label, #parentCards .cardbody .label,
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description,
+#memberships .fee small, #parentCards .fee small,
+#memberships .package-picker, #parentCards .package-picker,
+#memberships .package-note, #parentCards .package-note { color: #555; }
+#memberships .package-price, #parentCards .package-price,
+#memberships .package-benefits, #parentCards .package-benefits,
+#memberships .cardactions, #parentCards .cardactions { border-color: #ddd; }
+#memberships .package-picker select, #memberships .package-fixed,
+#parentCards .package-picker select, #parentCards .package-fixed {
+  background-color: #f8f8f8; color: #222; border-color: #ccc; color-scheme: light;
+}
+#memberships .benefit, #parentCards .benefit,
+#memberships .benefit svg, #parentCards .benefit svg { color: #333; }
+#memberships .status-note, #parentCards .status-note { color: #805a19; }
+#memberships .cardactions button, #parentCards .cardactions button { color: #222; }
+#memberships .cardactions button:hover, #parentCards .cardactions button:hover { color: #666; }
+#memberships .card-apply.application-action, #parentCards .card-apply.application-action {
+  background: #111; color: #fff; border-color: #111;
+}
+@media (hover:hover) {
+  #memberships .card-apply.application-action:hover, #parentCards .card-apply.application-action:hover {
+    background: #555; color: #fff; border-color: #555;
+  }
+}
+
+/* Fill the toolbar evenly when the categories fit on wider screens. */
+@media (min-width: 1101px) {
+  #memberships .tabs button { flex: 1 0 auto; }
+}
+
+/* Dark comparison panel and controls. */
+#compare .comparison-scroll, #compare .comparison-table { background: #111; color: #f5f5f5; }
+#compare .comparison-scroll { border-color: #454545; }
+#compare .comparison-table th, #compare .comparison-table td,
+#compare .comparison-table tbody tr:last-child > * { border-color: #383838; }
+#compare .comparison-table thead th, #compare .comparison-heading { background: #111; color: #fff; }
+#compare .comparison-table thead th:first-child,
+#compare .comparison-table tbody th[scope=row] { background: #191919; color: #ccc; }
+#compare .comparison-table td, #compare .comparison-benefits .benefit,
+#compare .comparison-benefits .benefit svg { color: #e6e6e6; }
+#compare .comparison-price { color: #fff; }
+#compare .comparison-table td small, #compare .comparison-table .note { color: #c4c4c4; }
+#compare .comparison-table .status-note { color: #e8cf98; }
+#compare .comparison-table td select { background: #1b1b1b; color: #fff; border-color: #626262; color-scheme: dark; }
+#compare .comparison-section-heading th { background: #191919; }
+#compare .comparison-toggle, #compare .comparison-toggle-icon { color: #eee; }
+#compare .comparison-toggle:hover { background: #303030; }
+#compare .comparison-table + .comparison-table { border-top-color: #292929; }
+#compare .comparison-actions button { background: transparent; color: #fff; border-color: #aaa; }
+#compare .comparison-actions button.primary { background: #fff; color: #111; border-color: #fff; }
+@media (hover:hover) {
+  #compare .comparison-actions button:hover { background: #444; color: #fff; border-color: #bbb; }
+  #compare .comparison-actions button.primary:hover { background: #ddd; color: #111; border-color: #ddd; }
+}
+
+/* Pricing comparison cards inspired by the reference. */
+#compare .comparison-scroll { overflow: visible; border: 0; border-radius: 0; background: transparent; }
+#compare .compare-card-group + .compare-card-group { margin-top: 48px; }
+#compare .compare-group-title { color: #fff; margin: 0 0 20px; font-size: 23px; font-weight: 400; }
+#compare .compare-card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 16px; }
+#compare .compare-plan { min-width: 0; padding: 28px; border: 1px solid #414141; border-radius: 14px; background: #111; color: #f5f5f5; }
+#compare .compare-plan-label { display: block; color: #aaa; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px; }
+#compare .compare-plan h3 { color: #fff; font-size: 23px; font-weight: 400; line-height: 1.25; }
+#compare .compare-plan-top > p { color: #c9c9c9; margin: 12px 0 24px; min-height: 65px; }
+#compare .compare-plan .comparison-price { font-size: 32px; }
+#compare .compare-plan small { display: block; color: #c8c8c8; margin: 7px 0 14px; }
+#compare .compare-plan .status-note { display: block; color: #e8cf98; margin-bottom: 12px; }
+#compare .compare-plan label { display: block; margin: 22px 0 8px; color: #ddd; font-size: 12px; }
+#compare .compare-plan select { width: 100%; min-width: 0; min-height: 46px; padding: 9px; background: #1b1b1b; color: #fff; border: 1px solid #666; border-radius: 4px; color-scheme: dark; }
+#compare .compare-plan .comparison-actions { display: grid; gap: 8px; margin-top: 14px; }
+#compare .compare-plan .comparison-actions button { width: 100%; }
+#compare .compare-plan-features { border-top: 1px solid #383838; margin-top: 26px; padding-top: 22px; }
+#compare .compare-plan-features h4 { color: #fff; margin: 0 0 14px; font-size: 13px; }
+#compare .compare-plan-features .benefit, #compare .compare-plan-features .benefit svg { color: #e5e5e5; }
+#compare .compare-plan details { border-top: 1px solid #383838; margin-top: 20px; padding-top: 16px; }
+#compare .compare-plan summary { color: #fff; cursor: pointer; font-size: 13px; }
+#compare .compare-plan details p { color: #ccc; margin-top: 12px; font-size: 13px; }
+#compare .compare-plan details .benefit { margin-top: 14px; }
+@media (max-width: 800px) { #compare .compare-card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 600px) { #compare .compare-card-grid { grid-template-columns: 1fr; } #compare .compare-plan-top > p { min-height: 0; } }
+
+/* Membership details drawer follows the pricing-card design. */
+.membership-detail-drawer { width: min(600px, 100%); padding: 32px 36px 48px; background: #fff; color: #111; }
+.membership-detail-drawer .drawerhead { margin-bottom: 30px; padding-bottom: 18px; border-bottom: 1px solid #ddd; }
+.membership-detail-drawer .drawerhead .eyebrow { margin: 0; color: #666; letter-spacing: .12em; }
+.membership-detail-drawer .drawerhead button { min-width: 44px; min-height: 44px; border: 1px solid #ccc; background: #fff; font-size: 15px; }
+.membership-detail-drawer .detail-intro h2 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 40px); line-height: 1.12; }
+.membership-detail-drawer .detail-intro p { color: #555; line-height: 1.6; margin: 0; }
+.membership-detail-drawer .detail-package { margin: 28px 0 32px; padding: 24px; border: 1px solid #dedede; border-radius: 12px; background: #f8f8f7; }
+.membership-detail-drawer .detail-overline { color: #666; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+.membership-detail-drawer .total { padding: 0; margin: 16px 0 20px; background: transparent; }
+.membership-detail-drawer .total small { display: block; color: #555; font-size: 12px; }
+.membership-detail-drawer .total strong { display: block; margin-top: 5px; font-size: 32px; font-weight: 400; }
+.membership-detail-drawer .detail-package label { color: #333; margin: 0 0 8px; }
+.membership-detail-drawer .detail-package select { min-height: 48px; border: 1px solid #bbb; background: #fff; }
+.membership-detail-drawer .detail-package .application-action { margin-top: 18px; min-height: 48px; }
+.membership-detail-drawer .detail-section { border-top: 1px solid #ddd; padding-top: 24px; margin-top: 26px; }
+.membership-detail-drawer .detail-section h3 { margin: 0 0 16px; font-size: 22px; font-weight: 400; }
+.membership-detail-drawer .detail-benefits { margin: 0; }
+.membership-detail-drawer .detail-benefits h4 { margin: 20px 0 12px; }
+.membership-detail-drawer .detail-benefits .benefit svg { color: #333; }
+.membership-detail-drawer .detail-benefits .package-note { color: #666; line-height: 1.6; margin-top: 22px; }
+@media (max-width: 600px) { .membership-detail-drawer { padding: 22px 20px 36px; } .membership-detail-drawer .detail-package { padding: 20px; } }
+
+/* Give the comparison introduction a clearer reading order. */
+#compare > .wrap > .eyebrow { color: #aaa; margin-bottom: 18px; }
+#compare .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 440px); align-items: end; gap: 36px; margin-bottom: 34px; }
+#compare .head h2 { margin: 0; line-height: 1.08; }
+#compare .head p { margin: 0; color: #d0d0d0; max-width: none; }
+#compare .compare-controls { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; padding: 24px 0 28px; margin: 0 0 28px; border-top: 1px solid #363636; border-bottom: 1px solid #363636; }
+#compare .compare-controls label { color: #ddd; font-size: 13px; font-weight: 400; }
+#compare .compare-controls select { width: min(100%, 400px); min-width: 0; min-height: 50px; background: #171717; color: #fff; border-color: #666; color-scheme: dark; }
+@media (max-width: 800px) {
+  #compare .head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 26px; }
+  #compare .head p { max-width: 540px; }
+  #compare .compare-controls { padding: 20px 0 24px; margin-bottom: 24px; }
+  #compare .compare-controls select { width: 100%; }
+}
+
+/* Custom comparison selector with a consistent dark menu. */
+#compare .compare-controls > span { color: #ddd; font-size: 13px; }
+#compare .compare-dropdown { position: relative; width: min(100%, 400px); }
+#compare .compare-dropdown summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 52px; padding: 13px 16px; border: 1px solid #666; border-radius: 4px; background: #171717; color: #fff; cursor: pointer; list-style: none; font-size: 14px; }
+#compare .compare-dropdown summary::-webkit-details-marker { display: none; }
+#compare .compare-dropdown summary:hover, #compare .compare-dropdown[open] summary { border-color: #bbb; background: #222; }
+#compare .compare-chevron { flex: 0 0 8px; width: 8px; height: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); margin: -4px 3px 0 0; }
+#compare .compare-dropdown[open] .compare-chevron { transform: rotate(225deg); margin-top: 4px; }
+#compare .compare-menu { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 5; padding: 6px; background: #1c1c1c; border: 1px solid #555; border-radius: 6px; box-shadow: 0 12px 28px #0009; }
+#compare .compare-menu button { display: block; width: 100%; min-height: 44px; padding: 10px 12px; border: 0; border-radius: 3px; background: transparent; color: #e8e8e8; text-align: left; font-family: TashkeelFrutiger, sans-serif; font-size: 14px; line-height: 1.35; }
+#compare .compare-menu button:hover { background: #333; color: #fff; }
+#compare .compare-menu button[aria-pressed=true] { background: #393939; color: #fff; box-shadow: inset 3px 0 #fff; }
+#compare .compare-menu button:focus-visible, #compare .compare-dropdown summary:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+@media (max-width: 800px) { #compare .compare-dropdown { width: 100%; } }
+
+/* Tashkeel blue highlights in the comparison selector. */
+#compare .compare-dropdown[open] summary { border-color: #3299cf; box-shadow: inset 0 0 0 1px #3299cf; }
+#compare .compare-menu button[aria-pressed=true] { background: #263541; color: #fff; box-shadow: inset 3px 0 #3299cf; }
+#compare .compare-menu button:hover { background: #454545; color: #fff; }
+#compare .compare-menu button[aria-pressed=true]:hover { background: #304959; color: #fff; }
+
+/* Centre membership details while keeping other application dialogs unchanged. */
+.overlay:has(.membership-detail-drawer) { justify-content: center; align-items: center; padding: 24px; background: rgba(0, 0, 0, .65); }
+.overlay .membership-detail-drawer { height: auto; max-height: min(88vh, 900px); max-height: min(88dvh, 900px); width: min(680px, 100%); border-radius: 12px; box-shadow: 0 20px 70px rgba(0, 0, 0, .3); overscroll-behavior: contain; }
+@media (max-width: 600px) {
+  .overlay:has(.membership-detail-drawer) { padding: 16px; }
+  .overlay .membership-detail-drawer { max-height: 90vh; max-height: 90dvh; }
+}
+
+/* Use the available width for the package and benefits on larger screens. */
+@media (min-width: 900px) {
+  .overlay .membership-detail-drawer { width: min(1120px, 100%); }
+  .membership-detail-drawer #drawerContent { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: 38px; align-items: start; }
+  .membership-detail-drawer .detail-intro { grid-column: 1 / -1; }
+  .membership-detail-drawer .detail-package { grid-column: 1; grid-row: 2; margin: 24px 0 0; }
+  .membership-detail-drawer .detail-section { grid-column: 2; margin-top: 24px; }
+  .membership-detail-drawer .rates-wrap { grid-column: 1 / -1; }
+  .membership-detail-drawer .detail-section:last-child { grid-column: 1 / -1; }
+}
+
+/* Editorial membership modal, aligned with the Tashkeel identity. */
+.overlay .membership-detail-drawer { background: #fff; border-radius: 2px; padding: 0; }
+.membership-detail-drawer .drawerhead { position: sticky; top: 0; z-index: 2; margin: 0; padding: 20px 32px; border-bottom: 1px solid #e5e5e5; background: #fff; }
+.membership-detail-drawer .drawerhead .eyebrow { color: #555; font-weight: 600; }
+.membership-detail-drawer .drawerhead .eyebrow::before { content: '◆'; color: #111; font-size: 12px; margin-right: 10px; }
+.membership-detail-drawer .drawerhead button { border: 0; font-size: 19px; }
+.membership-detail-drawer .drawerhead button:hover { background: #efefed; }
+.membership-detail-drawer #drawerContent { padding: 34px 40px 44px; }
+.membership-detail-drawer .detail-intro { padding-bottom: 25px; border-bottom: 1px solid #ddd; }
+.membership-detail-drawer .detail-intro h2 { font-size: clamp(32px, 3vw, 44px); font-weight: 400; letter-spacing: -.035em; }
+.membership-detail-drawer .detail-intro p { font-family: TashkeelFresco, Georgia, serif; font-size: 16px; }
+.membership-detail-drawer .detail-package { background: #111; border: 1px solid #111; border-radius: 0; padding: 28px; color: #fff; }
+.membership-detail-drawer .detail-overline { color: #bbb; }
+.membership-detail-drawer .total small, .membership-detail-drawer .detail-package label, .membership-detail-drawer .detail-package .note { color: #d0d0d0; }
+.membership-detail-drawer .total strong { color: #fff; font-size: 38px; }
+.membership-detail-drawer .detail-package select { background: #222; border-color: #666; color: #fff; color-scheme: dark; }
+.membership-detail-drawer .detail-package .application-action { background: #fff; border-color: #fff; color: #111; font-family: TashkeelFrutiger, sans-serif; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.membership-detail-drawer .detail-package .application-action:hover { background: #ddd; border-color: #ddd; color: #111; }
+.membership-detail-drawer .detail-section h3 { font-size: 25px; }
+.membership-detail-drawer .detail-benefits h4 { color: #666; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+.membership-detail-drawer .detail-benefits .benefit { gap: 12px; }
+.membership-detail-drawer .detail-benefits .benefit svg { color: #3299cf; }
+@media (max-width: 600px) {
+  .membership-detail-drawer .drawerhead { padding: 15px 20px; }
+  .membership-detail-drawer #drawerContent { padding: 26px 20px 32px; }
+  .membership-detail-drawer .detail-package { padding: 22px; }
+}
+
+/* Compact overview with optional terms to keep the modal short. */
+.membership-detail-drawer .detail-terms summary { cursor: pointer; font-size: 15px; font-weight: 600; }
+.membership-detail-drawer .detail-terms { padding-top: 15px; margin-top: 18px; }
+@media (min-width: 900px) {
+  .membership-detail-drawer .drawerhead { padding: 12px 32px; }
+  .membership-detail-drawer #drawerContent { padding: 22px 32px 26px; column-gap: 30px; }
+  .membership-detail-drawer .detail-intro { padding-bottom: 16px; }
+  .membership-detail-drawer .detail-intro h2 { font-size: 32px; margin-bottom: 6px; }
+  .membership-detail-drawer .detail-package { padding: 20px; margin-top: 16px; }
+  .membership-detail-drawer .total { margin: 10px 0 12px; }
+  .membership-detail-drawer .total strong { font-size: 32px; }
+  .membership-detail-drawer .detail-section { padding-top: 12px; margin-top: 16px; }
+  .membership-detail-drawer .detail-section h3 { font-size: 21px; margin-bottom: 8px; }
+  .membership-detail-drawer .detail-benefits h4 { margin: 12px 0 7px; }
+  .membership-detail-drawer .detail-benefits .benefit { gap: 5px; font-size: 13px; }
+  .membership-detail-drawer .detail-benefits .package-note { margin-top: 12px; }
+}
+
+/* Refine the modal into a lighter editorial membership overview. */
+.overlay .membership-detail-drawer { background: #f8f8f6; }
+.membership-detail-drawer .drawerhead { background: #f8f8f6; }
+.membership-detail-drawer .detail-intro { border-bottom: 0; padding-bottom: 10px; }
+.membership-detail-drawer .detail-intro h2 { font-size: clamp(34px, 3.2vw, 44px); }
+.membership-detail-drawer .detail-intro p { color: #555; }
+.membership-detail-drawer .detail-package { background: #fff; border: 1px solid #d8d8d4; border-top: 3px solid #3299cf; padding: 24px; color: #111; }
+.membership-detail-drawer .detail-overline { color: #666; }
+.membership-detail-drawer .total small, .membership-detail-drawer .detail-package label, .membership-detail-drawer .detail-package .note { color: #555; }
+.membership-detail-drawer .total strong { color: #111; }
+.membership-detail-drawer .detail-package select { background: #fff; border-color: #aaa; color: #111; color-scheme: light; }
+.membership-detail-drawer .detail-package .application-action { background: #111; border-color: #111; color: #fff; }
+.membership-detail-drawer .detail-package .application-action:hover { background: #444; border-color: #444; color: #fff; }
+.membership-detail-drawer .detail-section:not(.detail-terms) { border-top: 0; padding-top: 2px; }
+.membership-detail-drawer .detail-section h3 { font-family: TashkeelFresco, Georgia, serif; font-size: 25px; }
+.membership-detail-drawer .detail-benefits h4 { color: #686868; letter-spacing: .08em; }
+.membership-detail-drawer .detail-benefits .benefit { gap: 8px; }
+.membership-detail-drawer .detail-benefits .benefit svg { color: #3299cf; }
+.membership-detail-drawer .detail-terms { border-top: 1px solid #ccc; }
+.membership-detail-drawer .drawerhead .eyebrow::before { font-size: 18px; vertical-align: -1px; }
+
+/* Application steps and questions, in an editorial Tashkeel layout. */
+#process.section { background: #f3f3f1; padding-block: clamp(64px, 6vw, 100px); }
+#process .eyebrow, #faq .eyebrow { color: #666; letter-spacing: .13em; }
+#process .head { margin: 0 0 38px; }
+#process .head h2, #faq h2 { max-width: 620px; font-size: clamp(34px, 3.3vw, 48px); line-height: 1.12; }
+#process .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: #d6d6d2; border: 1px solid #d6d6d2; }
+#process .step { min-width: 0; min-height: 240px; padding: 30px; border: 0; background: #fff; }
+#process .step .num { display: block; margin: 0 0 35px; color: #3299cf; font: 400 14px/1 TashkeelFrutiger, sans-serif; letter-spacing: .08em; }
+#process .step h3 { font: 400 25px/1.25 TashkeelFresco, Georgia, serif; color: #111; }
+#process .step p { max-width: 380px; margin-top: 12px; color: #555; font: 400 15px/1.65 TashkeelFrutiger, sans-serif; }
+#process > .wrap > .note { margin-top: 24px; color: #666; }
+#faq.section { padding-block: clamp(64px, 6vw, 100px); background: #fff; }
+#faq .faq { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: clamp(40px, 8vw, 140px); align-items: start; }
+#faq .faq > div:last-child { border-top: 1px solid #cfcfca; }
+#faq details { border-bottom: 1px solid #d8d8d4; padding: 0; }
+#faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 70px; padding: 18px 0; list-style: none; color: #111; font: 400 20px/1.35 TashkeelFresco, Georgia, serif; cursor: pointer; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::after { content: '+'; flex: 0 0 30px; display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid #bbb; border-radius: 50%; font: 400 20px/1 TashkeelFrutiger, sans-serif; transition: background .2s, color .2s, border-color .2s; }
+#faq details[open] summary::after { content: '−'; color: #fff; background: #111; border-color: #111; }
+#faq summary:hover::after { background: #3299cf; border-color: #3299cf; color: #fff; }
+#faq details p { max-width: 690px; margin: 0; padding: 0 48px 24px 0; color: #555; font: 400 15px/1.7 TashkeelFrutiger, sans-serif; }
+@media (max-width: 800px) {
+  #process .steps { grid-template-columns: 1fr; }
+  #process .step { min-height: 0; padding: 24px; }
+  #process .step .num { margin-bottom: 20px; }
+  #faq .faq { grid-template-columns: 1fr; gap: 30px; }
+  #faq summary { min-height: 64px; font-size: 18px; }
+}
+
+/* Application process: editorial image and vertically ordered steps. */
+#process.section { background: #f3f2ef; }
+#process .process-layout { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1fr); gap: clamp(48px, 7vw, 120px); align-items: start; }
+#process .process-intro h2 { max-width: 520px; font-size: clamp(36px, 3.4vw, 50px); line-height: 1.08; }
+#process .process-intro > p { color: #555; font: 400 17px/1.6 TashkeelFresco, Georgia, serif; margin-top: 18px; }
+#process .process-image { position: relative; margin-top: 30px; overflow: hidden; background: #ddd; }
+#process .process-image img { display: block; width: 100%; height: clamp(240px, 24vw, 380px); object-fit: cover; }
+#process .process-image span { position: absolute; left: 0; bottom: 0; background: #111; color: #fff; padding: 12px 16px; font-size: 10px; letter-spacing: .1em; }
+#process .steps { display: block; background: transparent; border: 0; border-top: 1px solid #aaa; }
+#process .step { display: grid; grid-template-columns: 65px minmax(0, 1fr); gap: 16px; min-height: 0; padding: 24px 0 26px; background: transparent; border: 0; border-bottom: 1px solid #c9c9c5; }
+#process .step .num { color: #3299cf; font: 400 26px/1 TashkeelFrutiger, sans-serif; letter-spacing: -.02em; margin: 2px 0 0; }
+#process .step h3 { font-size: 25px; }
+#process .step p { margin-top: 8px; max-width: 470px; }
+#process .process-content > .note { margin-top: 20px; color: #666; }
+@media (max-width: 800px) {
+  #process .process-layout { grid-template-columns: 1fr; gap: 36px; }
+  #process .process-image img { height: 240px; }
+  #process .step { grid-template-columns: 48px minmax(0, 1fr); padding: 20px 0; }
+  #process .step .num { margin: 2px 0 0; font-size: 22px; }
+}
+
+/* Vertically balance the application steps with the editorial image. */
+@media (min-width: 801px) {
+  #process .process-layout { align-items: stretch; }
+  #process .process-content { align-self: end; display: flex; flex-direction: column; }
+  #process .step { padding-block: 25px; align-items: start; }
+  #process .process-content > .note { margin-bottom: 0; }
+}
+
+/* Application experience: an editorial header and a clear form workspace. */
+#journey { background: #f4f3f0; min-height: 70vh; }
+#journey .journeywrap { padding-top: 34px; padding-bottom: 90px; }
+#journey .journeytop { align-items: center; padding-bottom: 22px; margin-bottom: 40px; border-bottom: 1px solid #d3d1cd; }
+#journey .backlink { color: #333; text-decoration-color: #999; text-underline-offset: 5px; }
+#journey .backlink:hover { color: #000; text-decoration-color: #000; }
+#journey .journeywrap > .eyebrow { color: #666; margin-bottom: 14px; letter-spacing: .12em; }
+#journey .journeywrap > .eyebrow::before { content: '◆'; color: #111; margin-right: 9px; font-size: 12px; }
+#journey .journeywrap > h1 { font-size: clamp(36px, 4vw, 56px); font-weight: 400; line-height: 1.08; }
+#journey .journeyintro { margin: 18px 0 13px; color: #555; font-size: 13px; }
+#journey .progress { height: 3px; margin-bottom: 40px; background: #dedcd7; }
+#journey .progress i { background: #3299cf; }
+#journey .journeygrid { grid-template-columns: minmax(0, 1fr) minmax(260px, 330px); gap: clamp(30px, 4vw, 64px); }
+#journey .journeysteps { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 0; margin: 0 0 30px; border-bottom: 1px solid #ccc; }
+#journey .journeysteps button { flex: 1 0 125px; min-height: 68px; padding: 12px 14px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: #555; font-size: 12px; }
+#journey .journeysteps button span { color: #777; margin-bottom: 6px; }
+#journey .journeysteps button.current { color: #111; background: transparent; border-bottom-color: #3299cf; }
+#journey .journeysteps button.current span, #journey .journeysteps button.done span { color: #147bad; }
+#journey .journeysteps button:disabled { background: transparent; color: #777; }
+#journey .journeysteps button.needs-attention { border-bottom-color: #a02222; }
+#journey #journeyForm { padding: clamp(24px, 3vw, 40px); background: #fff; border: 1px solid #e1e0dc; }
+#journey #stepHeading { font: 400 clamp(26px, 2.2vw, 34px)/1.2 TashkeelFresco, Georgia, serif; color: #111; }
+#journey #journeyForm > .note { margin: 10px 0 0; color: #666; }
+#journey .fields { gap: 24px 20px; margin-top: 30px; }
+#journey .field > label { font-size: 13px; font-weight: 600; color: #333; }
+#journey #journeyForm input:not([type=checkbox]):not([type=radio]):not([type=file]), #journey #journeyForm select, #journey #journeyForm textarea { min-height: 50px; padding: 12px 14px; border: 1px solid #c7c5c0; background: #fff; border-radius: 0; }
+#journey #journeyForm input:focus, #journey #journeyForm select:focus, #journey #journeyForm textarea:focus { border-color: #3299cf; }
+#journey .choices { border-color: #d5d3ce; padding: 14px; }
+#journey .formnav { margin-top: 36px; padding-top: 24px; border-color: #dedcd8; }
+#journey .formnav button { min-height: 48px; padding-inline: 22px; }
+#journey .journeysummary { background: #fff!important; border: 1px solid #deddd9!important; border-top: 3px solid #3299cf!important; padding: 26px; }
+#journey .journeysummary .eyebrow { color: #666; margin-bottom: 14px; }
+#journey .journeysummary h3 { font: 400 24px/1.25 TashkeelFresco, Georgia, serif; }
+#journey .summaryfee { font-size: 28px; font-weight: 400; }
+#journey .journeysummary hr { border-color: #e0dedb; }
+@media (max-width: 800px) {
+  #journey .journeywrap { padding-top: 24px; padding-bottom: 55px; }
+  #journey .journeytop { margin-bottom: 28px; }
+  #journey .journeygrid { grid-template-columns: 1fr; gap: 24px; }
+  #journey .journeysummary { position: static; }
+  #journey .journeysteps { margin-bottom: 20px; }
+  #journey #journeyForm { padding: 24px 20px; }
+}
+#journey .journeygrid > div { min-width: 0; }
+
+/* Compact application banner. */
+#journey .journeytop { margin-bottom: 24px; }
+#journey .application-banner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 30%); min-height: 185px; margin-bottom: 20px; background: #fff; border: 1px solid #e1e0dc; }
+#journey .application-banner-copy { align-self: center; min-width: 0; padding: 28px 32px; }
+#journey .application-banner .eyebrow { color: #666; margin-bottom: 14px; letter-spacing: .12em; }
+#journey .application-banner .eyebrow::before { content: '◆'; color: #111; margin-right: 9px; font-size: 12px; }
+#journey .application-banner h1 { font-size: clamp(32px, 3.1vw, 46px); font-weight: 400; line-height: 1.08; }
+#journey .application-banner .journeyintro { margin: 16px 0 0; }
+#journey .application-banner-image { background: url('assets/reference-1.webp') center 48% / cover no-repeat; }
+@media (max-width: 800px) {
+  #journey .application-banner { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  #journey .application-banner-copy { padding: 24px 20px; border-top: 3px solid #3299cf; }
+  #journey .application-banner h1 { font-size: clamp(30px, 8vw, 38px); }
+  #journey .application-banner-image { display: none; }
+}
+
+/* Membership-only header. */
+.header { background: #fff; border-bottom: 1px solid #ddd; }
+.portal-nav { background: #fff; border: 0; }
+.portal-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 78px; overflow: visible; }
+.portal-logo { display: flex; align-items: center; flex: 0 0 auto; }
+.portal-logo img { display: block; width: 125px; max-width: 100%; height: auto; }
+.portal-links { display: flex; align-items: center; justify-content: center; gap: 28px; }
+.portal-links a { color: #111; text-decoration: none; white-space: nowrap; font-size: 13px; }
+.portal-links a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.portal-nav .wrap > button { flex: 0 0 auto; display: inline-block; min-height: 44px; padding: 10px 18px; }
+@media (max-width: 800px) {
+  .portal-nav .wrap { flex-wrap: wrap; gap: 0 14px; padding-top: 12px; }
+  .portal-logo img { width: 105px; }
+  .portal-nav .wrap > button { margin-left: auto; min-height: 42px; padding: 9px 12px; font-size: 12px; }
+  .portal-links { order: 3; justify-content: flex-start; width: 100%; gap: 22px; overflow-x: auto; padding: 13px 0; }
+}
+
+/* Wireframe footer content. */
+.footer .footer-simple { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: TashkeelFresco, Georgia, serif; color: #fff; }
+.footer .footer-simple a { color: #fff; }
+@media (max-width: 600px) { .footer .footer-simple { align-items: flex-start; flex-direction: column; gap: 10px; } }
+
+/* Shared select menus. */
+.t-select { position: relative; display: block; width: 100%; min-width: 0; }
+.t-select-native { position: absolute !important; width: 1px !important; height: 1px !important; min-height: 0 !important; padding: 0 !important; border: 0 !important; overflow: hidden; opacity: 0; pointer-events: none; }
+.t-select-trigger { position: relative; display: block; width: 100%; min-height: 48px; padding: 10px 38px 10px 14px; border: 1px solid #bdbab5; border-radius: 3px; background: #fff; color: #222; text-align: left; font: 400 13px/1.4 TashkeelFrutiger, sans-serif; }
+.t-select-trigger::after { content: ''; position: absolute; right: 16px; top: 19px; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); }
+.t-select-trigger[aria-expanded=true] { border-color: #3299cf; box-shadow: inset 0 0 0 1px #3299cf; }
+.t-select-menu { position: absolute; top: calc(100% + 5px); left: 0; right: 0; z-index: 8; display: block; max-height: 260px; overflow-y: auto; padding: 5px; border: 1px solid #c8c6c1; border-radius: 4px; background: #fff; box-shadow: 0 12px 24px #0003; }
+.t-select-menu[hidden] { display: none; }
+.t-select-option { display: block; width: 100%; min-height: 42px; padding: 10px 12px; border: 0; border-radius: 2px; background: transparent; color: #222; text-align: left; font: 400 13px/1.4 TashkeelFrutiger, sans-serif; }
+.t-select-option:hover { background: #efefed; }
+.t-select-option[aria-selected=true] { background: #eaf3f8; color: #111; box-shadow: inset 3px 0 #3299cf; }
+#compare .compare-plan .t-select-trigger { background: #1b1b1b; border-color: #666; color: #fff; }
+#compare .compare-plan .t-select-menu { background: #1c1c1c; border-color: #555; }
+#compare .compare-plan .t-select-option { color: #eee; }
+#compare .compare-plan .t-select-option:hover { background: #454545; }
+#compare .compare-plan .t-select-option[aria-selected=true] { background: #263541; color: #fff; }
+.t-select-trigger:focus-visible, .t-select-option:focus-visible { outline: 2px solid #3299cf; outline-offset: -3px; }
+
+/* Application: image-led introduction and a quieter editorial form. */
+#journey { background: #fff; }
+#journey .journeywrap { padding-top: 26px; }
+#journey .journeytop { border: 0; margin-bottom: 12px; padding-bottom: 12px; }
+#journey .application-banner { position: relative; display: flex; align-items: end; isolation: isolate; overflow: hidden; min-height: 245px; margin: 0; border: 0; background: #262626; color: #fff; }
+#journey .application-banner-image { position: absolute; inset: 0; z-index: -2; background: url('assets/tashkeel-membership-banner.jpg') center 45% / cover no-repeat; }
+#journey .application-banner::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(0,0,0,.84), rgba(0,0,0,.5) 55%, rgba(0,0,0,.2)); }
+#journey .application-banner-copy { align-self: end; padding: 32px 40px; max-width: 760px; }
+#journey .application-banner .eyebrow, #journey .application-banner .eyebrow::before, #journey .application-banner h1 { color: #fff; }
+#journey .application-banner .eyebrow { font-family: TashkeelFresco, Georgia, serif; text-transform: none; letter-spacing: 0; font-size: 15px; }
+#journey .application-banner h1 { font-size: clamp(36px, 3.5vw, 53px); line-height: 1.08; }
+#journey .application-banner .journeyintro { color: #eee; margin-top: 16px; }
+#journey .progress { margin: 0 0 38px; height: 3px; }
+#journey .journeygrid { align-items: start; }
+#journey .journeysteps { margin-bottom: 32px; }
+#journey .journeysteps button { padding: 13px 16px 14px; color: #666; }
+#journey .journeysteps button.current { font-weight: 600; }
+#journey #journeyForm { background: transparent; border: 0; padding: 0; }
+#journey #stepHeading { font-size: clamp(29px, 2.6vw, 38px); }
+#journey #journeyForm > .note { margin-top: 12px; }
+#journey .fields { margin-top: 32px; }
+#journey .field > label { margin-bottom: 9px; }
+#journey .journeysummary { background: #f4f3f0 !important; border: 0 !important; border-top: 3px solid #3299cf !important; padding: 28px; }
+#journey .journeysummary .eyebrow { letter-spacing: .1em; }
+#journey .journeysummary h3 { font-size: 26px; }
+#journey .journeysummary .summaryfee { margin: 16px 0; }
+#journey .formnav { border-top: 1px solid #ccc; }
+@media (max-width: 800px) {
+  #journey .journeywrap { padding-top: 20px; }
+  #journey .application-banner { min-height: 190px; }
+  #journey .application-banner-image { display: block; background-position: 60% center; }
+  #journey .application-banner::before { background: rgba(0,0,0,.64); }
+  #journey .application-banner-copy { border: 0; padding: 24px; }
+  #journey .application-banner h1 { font-size: clamp(31px, 8vw, 40px); }
+  #journey .progress { margin-bottom: 24px; }
+  #journey #journeyForm { padding: 0; }
+  #journey .journeysummary { padding: 22px; }
+}
+
+/* Application membership summary. */
+#journey .journeysummary { padding: 28px !important; background: #f4f3f0 !important; border-top: 3px solid #3299cf !important; }
+#journey .journeysummary > .eyebrow { display: flex; align-items: center; gap: 9px; color: #666; font-size: 10px; letter-spacing: .12em; margin: 0 0 18px; }
+#journey .journeysummary > .eyebrow::before { content: '◆'; color: #111; font-size: 11px; }
+#journey .journeysummary h3 { margin: 0 0 22px; font: 400 25px/1.2 TashkeelFresco, Georgia, serif; }
+#journey .summary-period, #journey .summary-price { padding: 15px 0; border-top: 1px solid #d8d6d1; }
+#journey .summary-period span, #journey .summary-price > span { display: block; color: #666; font-size: 11px; letter-spacing: .04em; }
+#journey .summary-period strong { display: block; color: #222; font-size: 14px; font-weight: 400; margin-top: 5px; }
+#journey .summary-price .summaryfee { color: #111; font-size: 30px; line-height: 1.15; margin: 7px 0 0; }
+#journey .journeysummary .pending-details { border-top: 1px solid #d8d6d1; margin: 0; padding: 0; }
+#journey .journeysummary .pending-details summary { display: flex; justify-content: space-between; align-items: center; min-height: 50px; list-style: none; font-size: 13px; font-weight: 400; }
+#journey .journeysummary .pending-details summary::-webkit-details-marker { display: none; }
+#journey .journeysummary .pending-details summary::after { content: '+'; font-size: 20px; line-height: 1; }
+#journey .journeysummary .pending-details[open] summary::after { content: '−'; }
+#journey .journeysummary .pending-details ul { margin-top: 0; line-height: 1.6; }
+#journey .journeysummary > .note { color: #666; font-size: 12px; line-height: 1.55; margin: 16px 0; }
+#journey .journeysummary hr { margin: 18px 0; border-color: #d8d6d1; }
+#journey .journeysummary > .backlink { min-height: 42px; font-size: 13px; }
+
+/* Application step navigation. */
+#journey .journeysteps { gap: 0; padding: 0; border: 1px solid #dfded9; background: #f7f7f5; overflow-x: auto; }
+#journey .journeysteps button { flex: 1 0 145px; min-height: 82px; padding: 15px 16px; border: 0; border-right: 1px solid #dfded9; border-bottom: 3px solid transparent; background: transparent; color: #646464; line-height: 1.35; }
+#journey .journeysteps button:last-child { border-right: 0; }
+#journey .journeysteps button span { display: block; color: #777; font-size: 11px; letter-spacing: .06em; margin-bottom: 8px; }
+#journey .journeysteps button.current { color: #111; background: #fff; border-bottom-color: #3299cf; font-weight: 600; }
+#journey .journeysteps button.current span { color: #147bad; }
+#journey .journeysteps button.done { background: #f0f3f3; color: #333; }
+#journey .journeysteps button.done span { color: #147bad; }
+#journey .journeysteps button:disabled { color: #737373; background: transparent; }
+#journey .journeysteps button.needs-attention { border-bottom-color: #a02222; }
+#journey .journeysteps button:focus-visible { outline-offset: -4px; }
+@media (max-width: 800px) {
+  #journey .journeysteps { scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+  #journey .journeysteps button { flex-basis: 155px; min-height: 76px; padding: 12px 14px; }
+}
+
+/* Application progress: connected markers and restrained typography. */
+#journey .journeysteps { gap: 0; border: 0; background: transparent; padding: 6px 0 12px; }
+#journey .journeysteps button, #journey .journeysteps button:disabled, #journey .journeysteps button.done, #journey .journeysteps button.current {
+  position: relative; flex: 1 0 145px; min-height: 84px; padding: 0 16px 0 0; border: 0; background: transparent; color: #666; font-weight: 400;
+}
+#journey .journeysteps button::before { content: ''; position: absolute; top: 17px; left: 37px; right: 0; height: 1px; background: #d3d2ce; }
+#journey .journeysteps button:last-child::before { display: none; }
+#journey .journeysteps button span, #journey .journeysteps button.current span, #journey .journeysteps button.done span {
+  display: grid; position: relative; place-items: center; width: 35px; height: 35px; margin: 0 0 12px; border: 1px solid #c5c4bf; border-radius: 50%; background: #fff; color: #666; font-size: 11px; letter-spacing: 0;
+}
+#journey .journeysteps button.current { color: #111; font-weight: 600; }
+#journey .journeysteps button.current span { color: #fff; background: #111; border-color: #111; box-shadow: 0 0 0 3px #d8edf7; }
+#journey .journeysteps button.done span { background: #e7f2f7; border-color: #3299cf; color: #11668c; }
+#journey .journeysteps button.needs-attention span { border-color: #a02222; color: #a02222; }
+#journey .journeysteps button.current.needs-attention span { background: #a02222; color: #fff; }
+@media (max-width: 800px) { #journey .journeysteps button { flex-basis: 155px; } }
+
+/* Align progress markers, connectors and labels consistently. */
+#journey .journeysteps button, #journey .journeysteps button:disabled, #journey .journeysteps button.done, #journey .journeysteps button.current { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding: 0 8px; }
+#journey .journeysteps button::before { top: 17px; left: calc(50% + 18px); right: calc(-50% + 18px); }
+#journey .journeysteps button span, #journey .journeysteps button.current span, #journey .journeysteps button.done span { flex: 0 0 35px; margin: 0 auto 12px; }
+
+/* Left-align step markers and labels with the form. */
+#journey .journeysteps button, #journey .journeysteps button:disabled, #journey .journeysteps button.done, #journey .journeysteps button.current { align-items: flex-start; text-align: left; padding: 0 16px 0 0; }
+#journey .journeysteps button::before { left: 37px; right: 0; }
+#journey .journeysteps button span, #journey .journeysteps button.current span, #journey .journeysteps button.done span { margin: 0 0 12px; }
+@media (min-width: 801px) {
+  #journey .journeysteps { justify-content: space-between; }
+  #journey .journeysteps button { flex: 1 1 0; min-width: 0; }
+  #journey .journeysteps button:last-child { flex: 0 0 auto; padding-right: 0; }
+}
+#journey .journeysteps button.needs-attention span { border-color: #a02222; color: #a02222; }
+#journey .journeysteps button.current.needs-attention span { background: #a02222; border-color: #a02222; color: #fff; box-shadow: 0 0 0 3px #f5dede; }
+
+/* Magazine-style application process. */
+#process .process-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, .55fr); gap: 32px; align-items: end; margin-bottom: 42px; }
+#process .process-heading h2 { max-width: 760px; font-size: clamp(38px, 4vw, 58px); line-height: 1.08; }
+#process .process-heading > p { max-width: 330px; margin: 0; color: #555; font: 400 17px/1.6 TashkeelFresco, Georgia, serif; }
+#process .process-layout { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: clamp(40px, 6vw, 95px); align-items: stretch; }
+#process .process-image { margin: 0; min-height: 420px; }
+#process .process-image img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; }
+#process .process-content { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+#process .steps { border: 0; }
+#process .step { grid-template-columns: 76px minmax(0, 1fr); gap: 18px; padding: 24px 0; }
+#process .step:first-child { border-top: 1px solid #c9c9c5; }
+#process .step .num { font-size: 38px; font-weight: 300; }
+#process .process-content > .note { margin-top: 22px; }
+@media (max-width: 800px) {
+  #process .process-heading, #process .process-layout { grid-template-columns: 1fr; gap: 20px; }
+  #process .process-heading { margin-bottom: 28px; }
+  #process .process-image, #process .process-image img { min-height: 0; height: 270px; }
+  #process .process-content { margin-top: 10px; }
+  #process .step { grid-template-columns: 55px minmax(0, 1fr); padding: 20px 0; }
+  #process .step .num { font-size: 30px; }
+}
+
+/* Editorial treatment for the application steps. */
+#process .process-content { justify-content: space-between; padding: 8px 0; }
+#process .steps { flex: 1; display: flex; flex-direction: column; }
+#process .step { flex: 1; align-content: center; grid-template-columns: 68px minmax(0, 1fr); gap: 20px; padding: 24px 0; border-color: #c7c5bf; }
+#process .step .num { color: #3299cf; font-size: 34px; line-height: 1; }
+#process .step h3 { font: 400 clamp(24px, 1.6vw, 30px)/1.2 TashkeelFresco, Georgia, serif; }
+#process .step p { margin-top: 12px; color: #555; line-height: 1.65; }
+#process .process-content > .note { margin: 22px 0 0; padding-left: 88px; }
+@media (max-width: 800px) {
+  #process .process-content { padding: 0; }
+  #process .step { grid-template-columns: 48px minmax(0, 1fr); gap: 14px; padding: 22px 0; }
+  #process .step .num { font-size: 28px; }
+  #process .process-content > .note { padding-left: 62px; }
+}
+
+/* Keep the introduction directly beneath the process title. */
+#process .process-heading { display: block; margin-bottom: 36px; }
+#process .process-heading h2 { max-width: 850px; }
+#process .process-heading p { max-width: 560px; margin: 14px 0 0; color: #555; font: 400 17px/1.6 TashkeelFresco, Georgia, serif; }
+@media (max-width: 800px) { #process .process-heading { margin-bottom: 26px; } }
+
+/* Place comparison introduction beneath its heading. */
+#compare .head { display: block; margin-bottom: 30px; }
+#compare .head p { max-width: 650px; margin: 14px 0 0; }
+@media (max-width: 800px) { #compare .head { margin-bottom: 26px; } }
+
+/* Balance the comparison introduction with its category selector. */
+@media (min-width: 801px) {
+  #compare > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); column-gap: clamp(40px, 6vw, 100px); align-items: end; }
+  #compare > .wrap > .eyebrow { grid-column: 1; margin-bottom: 18px; }
+  #compare > .wrap > .head { grid-column: 1; margin: 0; }
+  #compare > .wrap > .compare-controls { grid-column: 2; grid-row: 1 / span 2; width: 100%; margin: 0; padding: 0; border: 0; }
+  #compare > .wrap > .compare-controls .compare-dropdown { width: 100%; }
+  #compare > .wrap > .comparison-scroll { grid-column: 1 / -1; margin-top: 36px; padding-top: 30px; border-top: 1px solid #363636; }
+  #compare > .wrap > .note { grid-column: 1 / -1; }
+}
+
+/* Comparison plans: open columns inspired by the pricing reference. */
+#compare .compare-card-grid { gap: 0; align-items: stretch; border-left: 1px solid #303030; }
+#compare .compare-plan { display: flex; flex-direction: column; padding: 28px 30px 34px; border: 0; border-right: 1px solid #303030; border-radius: 0; background: #111; }
+#compare .compare-plan-top { display: flex; flex-direction: column; flex: 0 0 auto; }
+#compare .compare-plan-label { color: #aaa; margin-bottom: 12px; }
+#compare .compare-plan h3 { min-height: 56px; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 23px; line-height: 1.25; }
+#compare .compare-plan-top > p { min-height: 70px; margin: 10px 0 22px; color: #c9c9c9; }
+#compare .compare-plan .comparison-price { font-size: clamp(30px, 2.2vw, 40px); letter-spacing: -.03em; }
+#compare .compare-plan small { min-height: 34px; margin: 8px 0 0; }
+#compare .compare-plan .status-note { min-height: 32px; margin: 0; }
+#compare .compare-plan label { margin: 18px 0 8px; color: #bbb; }
+#compare .compare-plan .comparison-actions { gap: 8px; border-top: 1px solid #292929; padding-top: 16px; margin-top: 20px; }
+#compare .compare-plan .comparison-actions button { min-height: 44px; font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 13px; }
+#compare .compare-plan-features { flex: 1; border-top: 0; margin-top: 20px; padding-top: 0; }
+#compare .compare-plan-features h4 { color: #ddd; font-size: 12px; font-weight: 600; margin-bottom: 16px; }
+#compare .compare-plan-features .benefit { gap: 12px; color: #d1d1d1; }
+#compare .compare-plan-features .benefit svg { color: #3299cf; }
+#compare .compare-plan details { margin-top: 18px; padding-top: 14px; border-color: #303030; }
+#compare .compare-plan summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#compare .compare-plan summary::-webkit-details-marker { display: none; }
+#compare .compare-plan summary::after { content: '+'; color: #bbb; font-size: 19px; line-height: 1; }
+#compare .compare-plan details[open] summary::after { content: '−'; }
+@media (max-width: 800px) {
+  #compare .compare-card-grid { border-top: 1px solid #303030; }
+  #compare .compare-plan { border-bottom: 1px solid #303030; padding: 26px 24px; }
+}
+@media (max-width: 600px) {
+  #compare .compare-plan h3, #compare .compare-plan-top > p, #compare .compare-plan small, #compare .compare-plan .status-note { min-height: 0; }
+}
+
+/* Separate rounded pricing cards, matching the supplied reference. */
+#compare .compare-card-grid { gap: 16px; border: 0; }
+#compare .compare-plan { border: 1px solid #343434; border-radius: 20px; background: #111; }
+@media (max-width: 800px) {
+  #compare .compare-card-grid { border: 0; }
+  #compare .compare-plan { border: 1px solid #343434; }
+}
+
+/* Membership modal: softer, more considered details and package hierarchy. */
+.overlay .membership-detail-drawer { background: #fff; border-radius: 16px; }
+.membership-detail-drawer .drawerhead { background: #fff; padding: 18px 32px; border-bottom: 1px solid #e8e7e4; }
+.membership-detail-drawer .drawerhead button { border-radius: 50%; background: #f2f2f0; }
+.membership-detail-drawer #drawerContent { padding: 28px 36px 32px; }
+.membership-detail-drawer .detail-intro { padding-bottom: 18px; }
+.membership-detail-drawer .detail-intro h2 { font-size: clamp(34px, 3vw, 42px); }
+.membership-detail-drawer .detail-intro p { max-width: 700px; color: #555; }
+.membership-detail-drawer .detail-package { background: #f5f5f3; border: 1px solid #e3e2de; border-radius: 12px; padding: 25px; }
+.membership-detail-drawer .detail-overline { color: #555; font-size: 10px; letter-spacing: .12em; }
+.membership-detail-drawer .total { margin: 18px 0 22px; }
+.membership-detail-drawer .total strong { font-size: 38px; line-height: 1.1; }
+.membership-detail-drawer .detail-package .application-action { border-radius: 4px; margin-top: 18px; }
+.membership-detail-drawer .detail-section:not(.detail-terms) { padding: 4px 0 0; }
+.membership-detail-drawer .detail-section h3 { font-size: 27px; margin-bottom: 16px; }
+.membership-detail-drawer .detail-benefits h4 { margin: 15px 0 10px; }
+.membership-detail-drawer .detail-benefits .benefit { gap: 8px; line-height: 1.5; }
+.membership-detail-drawer .detail-terms { border-color: #ddd; }
+.membership-detail-drawer .detail-terms > summary { display: flex; align-items: center; justify-content: space-between; list-style: none; min-height: 38px; }
+.membership-detail-drawer .detail-terms > summary::-webkit-details-marker { display: none; }
+.membership-detail-drawer .detail-terms > summary::after { content: '+'; font-size: 22px; font-weight: 400; }
+.membership-detail-drawer .detail-terms[open] > summary::after { content: '−'; }
+@media (max-width: 600px) {
+  .membership-detail-drawer .drawerhead { padding: 14px 20px; }
+  .membership-detail-drawer #drawerContent { padding: 24px 20px 30px; }
+  .membership-detail-drawer .detail-package { padding: 20px; }
+}
+
+/* Improve dropdown readability and selected-state contrast. */
+.t-select-trigger, .t-select-option { font-size: 14px; line-height: 1.45; }
+.t-select-option { min-height: 46px; padding: 11px 14px; }
+#compare .compare-plan .t-select-option[aria-selected=true] { background: #34566a; color: #fff; box-shadow: inset 3px 0 #59b4e3; }
+#compare .compare-plan .t-select-option[aria-selected=true]:hover { background: #416a80; }
+
+/* Keep popup dropdown states visible and long options readable. */
+#drawerContent .t-select-trigger { background: #fff; color: #222; border: 1px solid #bdbab5; text-align: left; }
+#drawerContent .t-select-trigger[aria-expanded=true] { border-color: #3299cf; }
+#drawerContent .t-select-option { background: transparent; color: #222; border: 0; text-align: left; }
+#drawerContent .t-select-option:hover { background: #efefed; color: #111; }
+#drawerContent .t-select-option[aria-selected=true] { background: #eaf3f8; color: #111; box-shadow: inset 3px 0 #3299cf; }
+.t-select-trigger, .t-select-option { white-space: normal; overflow-wrap: anywhere; }
+#drawerContent button.t-select-trigger:not(.application-action):not(.backlink) { background: #fff; border: 1px solid #bdbab5; color: #222; }
+#drawerContent button.t-select-option:not(.application-action):not(.backlink) { background: transparent; border: 0; color: #222; }
+#drawerContent button.t-select-option[aria-selected=true]:not(.application-action):not(.backlink) { background: #eaf3f8; color: #111; }
+#drawerContent button.t-select-option:not(.application-action):not(.backlink):hover { background: #efefed; color: #111; }
+
+/* Readable package menus on light membership cards. */
+#memberships .membership .t-select-trigger, #parentCards .membership .t-select-trigger { background: #fff; border: 1px solid #bdbab5; color: #222; font-size: 14px; }
+#memberships .membership .t-select-menu, #parentCards .membership .t-select-menu { background: #fff; border-color: #bdbab5; }
+#memberships .membership .t-select-option, #parentCards .membership .t-select-option { background: transparent; color: #222; font-size: 14px; }
+#memberships .membership .t-select-option:hover, #parentCards .membership .t-select-option:hover { background: #efefed; color: #111; }
+#memberships .membership .t-select-option[aria-selected=true], #parentCards .membership .t-select-option[aria-selected=true] { background: #e4f1f8; color: #111; box-shadow: inset 3px 0 #3299cf; }
+
+/* Light membership cards share the comparison cards' proportions. */
+#memberships .membership, #memberships .membership:first-child,
+#parentCards .membership, #parentCards .membership:first-child { background: #fff; border: 1px solid #d9d9d6; border-radius: 20px; }
+#memberships .cardbody, #parentCards .cardbody, #memberships .basic-packages .cardbody { padding: 30px; }
+#memberships .cardbody h3, #parentCards .cardbody h3 { font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; font-size: 23px; line-height: 1.25; }
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description { font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif; color: #555; font-size: 14px; line-height: 1.55; }
+#memberships .fee, #parentCards .fee { font-size: clamp(30px, 2.2vw, 40px); font-weight: 400; }
+#memberships .cardactions, #parentCards .cardactions { border: 0; padding: 0; margin: 8px 0 0; }
+#memberships .cardactions button, #parentCards .cardactions button { width: 100%; min-height: 44px; padding: 9px 14px; border: 1px solid #aaa; border-radius: 3px; text-decoration: none; text-align: center; color: #111; font: 400 13px/1.4 TashkeelFrutiger, sans-serif; }
+#memberships .cardactions button:hover, #parentCards .cardactions button:hover { background: #f1f1ef; border-color: #555; }
+#memberships .card-apply.application-action, #parentCards .card-apply.application-action { min-height: 44px; font-family: TashkeelFrutiger, sans-serif; font-size: 13px; }
+#memberships .package-benefits, #parentCards .package-benefits { border: 0; padding-top: 0; margin-top: 22px; }
+#memberships .package-benefits .benefit, #parentCards .package-benefits .benefit { gap: 12px; }
+#memberships .package-benefits .benefit svg, #parentCards .package-benefits .benefit svg { color: #3299cf; }
+#memberships .package-benefits h4:not(:first-child), #parentCards .package-benefits h4:not(:first-child) { margin-top: 20px; }
+#memberships .card-footer, #parentCards .card-footer { margin-top: auto; padding-top: 20px; }
+@media (max-width: 800px) { #memberships .cardbody, #parentCards .cardbody, #memberships .basic-packages .cardbody { padding: 24px; } }
+
+/* Editorial membership category navigation. */
+#memberships .tabs { background: transparent; border: 0; border-bottom: 1px solid #d6d5d1; gap: 4px; margin: 30px 0 40px; }
+#memberships .tabs button { position: relative; background: transparent; border: 0; border-bottom: 3px solid transparent; color: #555; min-height: 56px; padding: 14px 16px; font-size: 12px; letter-spacing: .04em; }
+#memberships .tabs button:hover { background: #f3f3f1; color: #111; }
+#memberships .tabs button[aria-pressed=true] { background: transparent; color: #111; border-bottom-color: #3299cf; box-shadow: none; font-weight: 600; }
+#memberships .tabs button[aria-pressed=true]::before { content: '◆'; color: #3299cf; font-size: 8px; margin-right: 7px; vertical-align: 1px; }
+@media (max-width: 800px) { #memberships .tabs { gap: 0; margin: 24px 0 30px; } #memberships .tabs button { padding: 12px 15px; } }
+#memberships .tabs button[aria-pressed=true]::before { font-size: 14px; vertical-align: 0; }
+
+/* Subtle tab hover that does not compete with the active indicator. */
+#memberships .tabs button:not([aria-pressed=true]):hover { background: transparent; color: #111; border-bottom-color: #9ccfe8; }
+#memberships .tabs button[aria-pressed=true]:hover { background: transparent; color: #111; border-bottom-color: #3299cf; }
+
+/* Keep FAQ icons and labels aligned on every row. */
+#faq summary { align-items: center; }
+#faq summary::after { box-sizing: border-box; flex: 0 0 32px; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; padding: 0 0 2px; font: 400 20px/1 Arial, sans-serif; }
+#process.section { background: #f5f5f5; }
+
+/* Centred membership assistance modal. */
+.overlay:has(.assistance-drawer) { justify-content: center; align-items: center; padding: 24px; background: rgba(0,0,0,.65); }
+.overlay .assistance-drawer { width: min(680px, 100%); height: auto; max-height: 90vh; max-height: 90dvh; overflow-y: auto; overscroll-behavior: contain; padding: 0; background: #fff; border-radius: 16px; box-shadow: 0 20px 70px #0005; }
+.assistance-drawer .drawerhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; margin: 0; padding: 18px 28px; background: #fff; border-bottom: 1px solid #e8e7e4; }
+.assistance-drawer .drawerhead .eyebrow { margin: 0; color: #555; }
+.assistance-drawer .drawerhead .eyebrow::before { content: '◆'; margin-right: 10px; color: #111; font-size: 14px; }
+.assistance-drawer .drawerhead button { width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: #f2f2f0; font-size: 18px; }
+.assistance-drawer #drawerContent { padding: 28px 32px 32px; }
+.assistance-drawer h2 { font-size: clamp(30px, 3vw, 38px); }
+.assistance-drawer #helpForm { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; margin-top: 20px; }
+.assistance-drawer #helpForm label { margin: 0 0 -8px; }
+.assistance-drawer #helpForm label, .assistance-drawer #helpForm input, .assistance-drawer #helpForm .t-select, .assistance-drawer #helpForm textarea, .assistance-drawer #helpForm .note, .assistance-drawer #helpForm > button { grid-column: 1 / -1; }
+.assistance-drawer #helpForm input { min-height: 46px; }
+.assistance-drawer #helpForm textarea { min-height: 85px; }
+.assistance-drawer #helpForm > button { width: 100%; }
+@media (max-width: 600px) { .overlay:has(.assistance-drawer) { padding: 16px; } .assistance-drawer .drawerhead { padding: 14px 20px; } .assistance-drawer #drawerContent { padding: 24px 20px; } }
+
+/* Compact assistance form on larger screens. */
+.overlay .assistance-drawer { width: min(800px, 100%); }
+.assistance-drawer #helpForm { gap: 15px 18px; }
+.assistance-drawer #helpForm .help-field { min-width: 0; }
+.assistance-drawer #helpForm .help-field label { display: block; margin: 0 0 6px; }
+.assistance-drawer #helpForm .help-field input, .assistance-drawer #helpForm .help-field textarea { width: 100%; }
+.assistance-drawer #helpForm .help-field-wide, .assistance-drawer #helpForm > .note, .assistance-drawer #helpForm > button { grid-column: 1 / -1; }
+.assistance-drawer #helpForm > .note { margin: 0; }
+@media (max-width: 600px) { .assistance-drawer #helpForm { grid-template-columns: 1fr; } }
+#process .process-content > .note { padding-left: 0; text-align: left; }
+
+/* Keep the internal comparison value control out of the page layout. */
+#compare #compareSelect[aria-hidden=true] { display: none; }
+
+/* Introductory paragraphs sit directly beneath section headings. */
+.section .head { display: block; }
+.section .head > p { max-width: 650px; margin: 14px 0 0; }
+
+/* Membership detail package: editorial pricing treatment. */
+.membership-detail-drawer .detail-package { background: #f5f5f3; border: 0; border-radius: 0; padding: 28px; }
+.membership-detail-drawer .detail-overline { display: flex; align-items: center; gap: 9px; color: #555; font-size: 10px; letter-spacing: .12em; }
+.membership-detail-drawer .detail-overline::before { content: '◆'; color: #3299cf; font-size: 13px; }
+.membership-detail-drawer .total { margin: 23px 0 20px; padding-bottom: 22px; border-bottom: 1px solid #d6d5d1; }
+.membership-detail-drawer .total small { color: #666; font-size: 12px; }
+.membership-detail-drawer .total strong { margin-top: 7px; font-size: clamp(34px, 2.7vw, 42px); letter-spacing: -.03em; }
+.membership-detail-drawer .detail-package label { margin-bottom: 9px; color: #333; font-size: 12px; font-weight: 600; }
+.membership-detail-drawer .detail-package .note { margin: 12px 0 0; color: #666; line-height: 1.55; }
+.membership-detail-drawer .detail-package .application-action { margin-top: 22px; min-height: 50px; border-radius: 0; font-size: 11px; letter-spacing: .08em; }
+@media (max-width: 600px) { .membership-detail-drawer .detail-package { padding: 22px; } }
+
+/* Warm Tashkeel accent used sparingly for active and interactive details. */
+:root { --tashkeel-yellow: #e8a400; }
+#memberships .tabs button[aria-pressed=true], #memberships .tabs button[aria-pressed=true]:hover { border-bottom-color: var(--tashkeel-yellow); }
+#memberships .tabs button[aria-pressed=true]::before { color: var(--tashkeel-yellow); }
+#memberships .tabs button:not([aria-pressed=true]):hover { border-bottom-color: #e8c66d; }
+.membership-detail-drawer .detail-overline::before { color: var(--tashkeel-yellow); }
+#journey .journeysteps button.current span { box-shadow: 0 0 0 3px #f8e4ad; }
+#journey .journeysteps button.current.needs-attention span { box-shadow: 0 0 0 3px #f5dede; }
+@media (hover:hover) {
+  .portal-links a:hover { text-decoration-color: var(--tashkeel-yellow); text-decoration-thickness: 2px; }
+  #memberships .cardactions button:hover, #parentCards .cardactions button:hover { border-color: var(--tashkeel-yellow); }
+  #faq summary:hover::after { background: var(--tashkeel-yellow); border-color: var(--tashkeel-yellow); color: #111; }
+}
+/* Blue identifies the active membership category; yellow remains secondary. */
+#memberships .tabs button[aria-pressed=true], #memberships .tabs button[aria-pressed=true]:hover { border-bottom-color: #3299cf; }
+#memberships .tabs button[aria-pressed=true]::before { color: #3299cf; }
+
+/* Yellow hover for primary actions. */
+@media (hover: hover) {
+  button.primary:not(:disabled):hover,
+  button.application-action:not(:disabled):hover,
+  #memberships .card-apply.application-action:not(:disabled):hover,
+  #parentCards .card-apply.application-action:not(:disabled):hover,
+  #compare .comparison-actions button.primary:not(:disabled):hover,
+  .membership-detail-drawer .detail-package .application-action:not(:disabled):hover { background: var(--tashkeel-yellow); border-color: var(--tashkeel-yellow); color: #111; }
+}
+#journey .journeysteps button.current span { box-shadow: 0 0 0 3px #d8edf7; }
+#journey .journeysteps button.current.needs-attention span { box-shadow: 0 0 0 3px #f5dede; }
+
+/* Date fields match the portal's form controls. The device calendar remains native. */
+#journey #journeyForm input[type=date], .assistance-drawer input[type=date] {
+  min-height: 50px;
+  padding: 12px 14px;
+  border: 1px solid #bdbab5;
+  border-radius: 3px;
+  background: #fff;
+  color: #222;
+  font: 400 14px/1.4 TashkeelFrutiger, sans-serif;
+  color-scheme: light;
+}
+#journey #journeyForm input[type=date]:hover, .assistance-drawer input[type=date]:hover { border-color: #777; }
+#journey #journeyForm input[type=date]:focus-visible, .assistance-drawer input[type=date]:focus-visible { outline: 2px solid #3299cf; outline-offset: 2px; }
+#journey input[type=date]::-webkit-calendar-picker-indicator, .assistance-drawer input[type=date]::-webkit-calendar-picker-indicator { cursor: pointer; opacity: .7; padding: 4px; }
+/* Native time picker retains browser validation and matches other fields. */
+.assistance-drawer select#helpTime { display: block; width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #bdbab5; border-radius: 3px; background: #fff; color: #222; font: 400 14px/1.4 TashkeelFrutiger, sans-serif; }
+#journey .t-select-trigger[aria-invalid=true] { border-color: #a02222; }
+.portal-nav .wrap > .resume-link { min-height: 44px; padding: 9px 12px; background: transparent; border: 0; color: #333; font: 400 12px TashkeelFrutiger, sans-serif; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 800px) { .portal-nav .wrap > .resume-link { order: 4; margin: 0 0 10px; } }
+@media (hover: hover) {
+  .membership-hero .actions button.primary:hover,
+  .membership-hero .actions .compare-link:hover { background: var(--tashkeel-yellow); border-color: var(--tashkeel-yellow); color: #111; }
+}
+@media (hover: hover) {
+  .membership-hero .actions .compare-link:hover { background: #fff; border-color: #fff; color: #111; }
+}
+@media (hover: hover) {
+  .membership-hero .actions button.primary:hover { background: #bab0a5; border-color: #bab0a5; color: #111; }
+}
+@media (hover: hover) {
+  #memberships .cardactions button:hover, #parentCards .cardactions button:hover { background: transparent; border-color: var(--tashkeel-yellow); color: #111; }
+}
+
+/* Improve comparison card density and legibility. */
+#compare .compare-plan { border-color: #4a4a4a; }
+#compare .compare-plan h3 { min-height: 48px; }
+#compare .compare-plan-top > p { min-height: 56px; margin: 8px 0 16px; }
+#compare .compare-plan small { min-height: 28px; }
+#compare .compare-plan .status-note { min-height: 24px; font-size: 12px; line-height: 1.4; }
+#compare .compare-plan label { margin-top: 12px; color: #dedede; font-size: 13px; }
+@media (max-width: 600px) {
+  #compare .compare-plan h3, #compare .compare-plan-top > p, #compare .compare-plan small, #compare .compare-plan .status-note { min-height: 0; }
+  #compare .compare-plan .status-note:empty { display: none; }
+}
+.footer { min-height: 0; padding-bottom: 30px; }
+
+/* Preserve the original workspace image proportions with the sharper source. */
+#process .process-image { aspect-ratio: 750 / 563; }
+#process .process-image img { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+@media (max-width: 800px) { #process .process-image { aspect-ratio: auto; height: 270px; } }
+
+/* Refined membership package panel. */
+.membership-detail-drawer .detail-package { background: #f8f8f6; border: 1px solid #e0dfdb; border-radius: 12px; padding: 28px; }
+.membership-detail-drawer .detail-overline { color: #555; font-size: 11px; letter-spacing: .1em; }
+.membership-detail-drawer .total { margin: 24px 0; padding-bottom: 24px; border-color: #deddd9; }
+.membership-detail-drawer .total small { color: #555; font-size: 13px; }
+.membership-detail-drawer .total strong { margin-top: 8px; }
+.membership-detail-drawer .detail-package label { margin-bottom: 10px; font-size: 13px; }
+.membership-detail-drawer .detail-package .application-action { margin-top: 24px; border-radius: 4px; }
+@media (max-width: 600px) { .membership-detail-drawer .detail-package { padding: 22px; } }
+
+
+/* Small desktop spacing adjustment for the membership popup. */
+@media (min-width: 900px) {
+  .overlay .membership-detail-drawer { max-height: calc(100dvh - 24px); }
+  .membership-detail-drawer .drawerhead { padding-block: 10px; }
+  .membership-detail-drawer #drawerContent { padding-top: 18px; padding-bottom: 18px; }
+  .membership-detail-drawer .detail-intro { padding-bottom: 6px; }
+  .membership-detail-drawer .detail-package { margin-top: 12px; padding-block: 20px; }
+  .membership-detail-drawer .total { margin-block: 15px; padding-bottom: 15px; }
+  .membership-detail-drawer .detail-section:not(.detail-terms) { margin-top: 12px; }
+  .membership-detail-drawer .detail-benefits .benefit { gap: 4px; }
+  .membership-detail-drawer .detail-terms { margin-top: 10px; padding-top: 8px; }
+}
+#memberships .cardbody > .cardactions, #parentCards .cardbody > .cardactions { margin: 8px 0 0; padding: 0; }
+#memberships .cardbody > .card-apply.application-action, #parentCards .cardbody > .card-apply.application-action { margin-bottom: 0; }
+#memberships .cardbody > .cardactions, #parentCards .cardbody > .cardactions { margin-top: 12px; }
+
+/* Light open menus contrast against dark comparison cards. */
+#compare .compare-plan .t-select-menu { background: #fff; border-color: #c8c6c1; box-shadow: 0 12px 28px #0006; }
+#compare .compare-plan .t-select-option { background: transparent; color: #222; }
+#compare .compare-plan .t-select-option:hover { background: #f0f0ee; color: #111; }
+#compare .compare-plan .t-select-option[aria-selected=true] { background: #e5f1f8; color: #111; box-shadow: inset 3px 0 #3299cf; }
+#compare .compare-plan .t-select-option[aria-selected=true]:hover { background: #d9ebf5; color: #111; }
+#journey .journeysummary > .eyebrow::before { color: var(--tashkeel-yellow); }
+
+/* Membership card hierarchy and expandable privileges. */
+#memberships .cardbody .label, #parentCards .cardbody .label { color: #505050; font-size: 11px; font-weight: 600; letter-spacing: .08em; }
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 54px; }
+#memberships .package-price, #parentCards .package-price { padding-top: 16px; }
+#memberships .package-benefits, #parentCards .package-benefits { border-top: 1px solid #dededb; padding-top: 20px; margin-top: 22px; }
+#memberships .card-privileges, #parentCards .card-privileges { margin-top: 20px; border-top: 1px solid #dededb; }
+#memberships .card-privileges summary, #parentCards .card-privileges summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; cursor: pointer; list-style: none; font-size: 13px; font-weight: 600; }
+#memberships .card-privileges summary::-webkit-details-marker, #parentCards .card-privileges summary::-webkit-details-marker { display: none; }
+#memberships .card-privileges summary::after, #parentCards .card-privileges summary::after { content: '+'; font-size: 20px; font-weight: 400; line-height: 1; }
+#memberships .card-privileges[open] summary::after, #parentCards .card-privileges[open] summary::after { content: '−'; }
+#memberships .card-privileges .benefit, #parentCards .card-privileges .benefit { margin: 4px 0 6px; }
+@media (max-width: 800px) { #memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 0; } }
+
+/* Clearer price hierarchy on light membership cards. */
+#memberships .package-price, #parentCards .package-price { padding: 18px 0 20px; border-bottom: 1px solid #e3e2de; }
+#memberships .fee, #parentCards .fee { color: #111; font-size: clamp(32px, 2.35vw, 42px); font-weight: 400; line-height: 1.08; letter-spacing: -.035em; }
+#memberships .fee small, #parentCards .fee small { margin-top: 10px; color: #666; font-size: 12px; line-height: 1.5; letter-spacing: 0; }
+#memberships .package-picker, #parentCards .package-picker { margin-top: 18px; }
+@media (max-width: 600px) { #memberships .fee, #parentCards .fee { font-size: 34px; } }
+@media (min-width: 900px) {
+  .overlay .membership-detail-drawer { min-height: min(660px, calc(100dvh - 32px)); }
+}
+
+/* Fit the desktop membership overview within shorter screens. */
+@media (min-width: 900px) and (max-height: 850px) {
+  .overlay:has(.membership-detail-drawer) { padding-block: 10px; }
+  .overlay .membership-detail-drawer { max-height: calc(100dvh - 20px); min-height: 0; }
+  .membership-detail-drawer .drawerhead { padding-block: 6px; }
+  .membership-detail-drawer #drawerContent { padding-top: 14px; padding-bottom: 12px; }
+  .membership-detail-drawer .detail-intro h2 { margin-bottom: 3px; }
+  .membership-detail-drawer .detail-intro .status-note { margin: 4px 0; }
+  .membership-detail-drawer .detail-package { padding-block: 16px; margin-top: 8px; }
+  .membership-detail-drawer .total { margin-block: 10px; padding-bottom: 10px; }
+  .membership-detail-drawer .detail-package .application-action { margin-top: 14px; }
+  .membership-detail-drawer .detail-section:not(.detail-terms) { margin-top: 8px; }
+  .membership-detail-drawer .detail-section h3 { margin-bottom: 6px; }
+  .membership-detail-drawer .detail-benefits h4 { margin: 8px 0 5px; }
+  .membership-detail-drawer .detail-benefits .benefit { gap: 3px; }
+  .membership-detail-drawer .detail-benefits .package-note { margin-top: 8px; }
+  .membership-detail-drawer .detail-terms { margin-top: 6px; padding-top: 5px; }
+}
+
+/* Size the membership modal to its content without an empty bottom area. */
+@media (min-width: 900px) {
+  .overlay .membership-detail-drawer { min-height: 0; height: auto; max-height: calc(100dvh - 24px); }
+}
+@media (min-width: 900px) {
+  .overlay .membership-detail-drawer { min-height: min(760px, calc(100dvh - 24px)); }
+}
+
+/* Balance the taller overview without leaving a large empty footer. */
+@media (min-width: 900px) {
+  .membership-detail-drawer:not(:has(.rates-wrap)) { display: flex; flex-direction: column; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) #drawerContent { flex: 1; grid-template-rows: auto 1fr auto; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) .detail-package { align-self: stretch; display: flex; flex-direction: column; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) .detail-package .application-action { margin-top: auto; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) .detail-terms { align-self: end; }
+}
+
+/* Keep package content compact inside the taller modal. */
+@media (min-width: 900px) {
+  .membership-detail-drawer:not(:has(.rates-wrap)) #drawerContent { grid-template-rows: auto auto auto; align-content: space-between; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) .detail-package { align-self: start; display: block; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) .detail-package .application-action { margin-top: 20px; }
+}
+
+/* Match the reference's more even spacing inside the desktop details popup. */
+@media (min-width: 900px) and (min-height: 700px) {
+  .membership-detail-drawer .drawerhead { padding-block: 14px; }
+  .membership-detail-drawer:not(:has(.rates-wrap)) #drawerContent { align-content: start; row-gap: 0; padding-top: 24px; padding-bottom: 20px; }
+  .membership-detail-drawer .detail-intro { padding-bottom: 22px; }
+  .membership-detail-drawer .detail-package { padding-block: 25px; margin-top: 8px; }
+  .membership-detail-drawer .total { margin-block: 20px; padding-bottom: 20px; }
+  .membership-detail-drawer .detail-benefits h4 { margin: 14px 0 8px; }
+  .membership-detail-drawer .detail-benefits .benefit { gap: 8px; }
+  .membership-detail-drawer .detail-benefits .package-note { margin-top: 12px; }
+  .membership-detail-drawer .detail-terms { margin-top: 20px; padding-top: 12px; }
+}
+
+/* Give each membership card label the same subtle Tashkeel accent. */
+#memberships .cardbody .label,
+#parentCards .cardbody .label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+}
+#memberships .cardbody .label::before,
+#parentCards .cardbody .label::before {
+  content: '';
+  flex: 0 0 6px;
+  width: 6px;
+  height: 6px;
+  background: var(--tashkeel-yellow);
+  transform: rotate(45deg);
+}
+
+/* Young Artists Club: a warmer editorial page with clear programme hierarchy. */
+#familyPage > .wrap { padding-bottom: 24px; }
+#familyPage .back { display: inline-block; margin-top: 30px; font-size: 13px; text-underline-offset: 5px; }
+#familyPage .hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(36px, 6vw, 90px); align-items: center; padding: 38px 0 72px; }
+#familyPage .family-hero-copy { max-width: 510px; }
+#familyPage .family-hero-copy .eyebrow::before, #familyPage .familycontent .eyebrow::before, #familyPage .family-parents > .eyebrow::before { content: '◆'; color: var(--tashkeel-yellow); margin-right: 9px; }
+#familyPage .hero h1 { font-size: clamp(46px, 5vw, 72px); line-height: 1.04; letter-spacing: -.035em; }
+#familyPage .hero p:not(.note) { font: 400 18px/1.65 TashkeelFresco, Georgia, serif; margin: 24px 0 30px; }
+#familyPage .hero .note { max-width: 370px; margin: 18px 0 0; color: #696969; font: 400 13px/1.55 TashkeelFrutiger, sans-serif; }
+#familyPage .hero-image { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+#familyPage .familycontent { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(36px, 7vw, 100px); align-items: center; background: #f3f3f1; padding: clamp(32px, 5vw, 64px); border: 0; }
+#familyPage .familycontent h2 { font-size: clamp(32px, 3.3vw, 46px); }
+#familyPage .family-included p { max-width: 520px; margin-top: 16px; font: 400 17px/1.7 TashkeelFresco, Georgia, serif; }
+#familyPage .family-price { padding: 30px; background: #fff; border: 1px solid #e2e1dd; border-radius: 12px; }
+#familyPage .family-price h2 { font-size: 38px; }
+#familyPage .family-price p { margin-top: 10px; font-size: 14px; line-height: 1.6; }
+#familyPage .family-price button { width: 100%; margin-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+#familyPage #youngTerms { padding-block: 76px; }
+#familyPage #youngTerms h2 { margin-bottom: 20px; }
+#familyPage #youngTerms > p { max-width: 780px; margin: 0 0 14px; line-height: 1.7; }
+#familyPage #youngTerms details { max-width: 900px; border-bottom: 1px solid #ddd; }
+#familyPage #youngTerms summary { padding: 18px 0; font-size: 15px; font-weight: 600; }
+#familyPage .family-parents { padding-top: 70px; }
+#familyPage .family-parents .head { display: block; margin-bottom: 30px; }
+#familyPage .family-parents .head p { margin-top: 14px; max-width: 600px; }
+#familyPage #parentCards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 800px) {
+  #familyPage .hero { grid-template-columns: 1fr; gap: 30px; padding: 30px 0 50px; }
+  #familyPage .hero h1 { font-size: clamp(42px, 10vw, 60px); }
+  #familyPage .hero-image { aspect-ratio: 4 / 3; }
+  #familyPage .familycontent { grid-template-columns: 1fr; gap: 30px; padding: 28px 22px; }
+  #familyPage .family-price { padding: 24px; }
+  #familyPage #youngTerms, #familyPage .family-parents { padding-block: 50px; }
+  #familyPage #parentCards { grid-template-columns: 1fr; }
+}
+
+/* Match the home banner with centered copy over a full-width photograph. */
+#familyPage .hero { position: relative; display: flex; justify-content: center; align-items: center; width: 100vw; margin-left: calc(50% - 50vw); min-height: clamp(480px, 44vw, 650px); padding: 48px; overflow: hidden; background: #292a28; text-align: center; }
+#familyPage .hero-image { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center; }
+#familyPage .hero::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.55); }
+#familyPage .family-hero-copy { position: relative; z-index: 1; max-width: 800px; color: #fff; }
+#familyPage .family-hero-copy .eyebrow { color: #fff; letter-spacing: .16em; }
+#familyPage .family-hero-copy .eyebrow::before { content: ''; display: block; width: 28px; height: 2px; margin: 0 auto 22px; background: #fff; }
+#familyPage .hero h1 { color: #fff; font-size: clamp(40px, 4.5vw, 64px); letter-spacing: 0; }
+#familyPage .hero p:not(.note) { max-width: 620px; margin: 18px auto 28px; color: #fff; }
+#familyPage .hero .actions { justify-content: center; }
+#familyPage .hero .actions .primary { min-width: 190px; background: #fff; border-color: #fff; color: #111; font: 600 11px TashkeelFrutiger, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+#familyPage .hero .actions .primary:hover { background: #bab0a5; border-color: #bab0a5; }
+#familyPage .hero .note { max-width: none; margin: 18px auto 0; color: #fff; }
+#familyPage .familycontent { margin-top: 72px; }
+@media (max-width: 800px) {
+  #familyPage .hero { min-height: 550px; padding: 42px 24px; }
+  #familyPage .hero h1 { font-size: clamp(36px, 9vw, 48px); }
+  #familyPage .hero p:not(.note) { font-size: 16px; }
+  #familyPage .familycontent { margin-top: 50px; }
+}
+
+/* Young Artists programme: practical details with a stronger editorial rhythm. */
+#familyPage .familycontent { grid-template-columns: minmax(0, 1.45fr) minmax(300px, .65fr); align-items: stretch; gap: clamp(40px, 6vw, 90px); padding: clamp(36px, 5vw, 72px); }
+#familyPage .family-included { display: flex; flex-direction: column; justify-content: center; }
+#familyPage .family-included p { max-width: 620px; }
+#familyPage .family-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 38px; }
+#familyPage .family-facts > div { border-top: 1px solid #bdbdb8; padding-top: 15px; }
+#familyPage .family-facts span { display: block; color: #248ec3; font-size: 12px; letter-spacing: .06em; }
+#familyPage .family-facts strong { display: block; margin-top: 14px; font: 400 19px/1.25 TashkeelFresco, Georgia, serif; }
+#familyPage .family-facts small { display: block; margin-top: 7px; color: #666; font-size: 12px; line-height: 1.5; }
+#familyPage .family-price { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 3vw, 42px); background: #111; border: 0; border-radius: 0; color: #fff; }
+#familyPage .family-price .eyebrow { color: #d6d6d6; }
+#familyPage .family-price h2 { color: #fff; margin-top: 20px; font-size: clamp(38px, 3.1vw, 50px); }
+#familyPage .family-price p { color: #d7d7d7; max-width: 300px; margin-top: 14px; }
+#familyPage .family-price button { margin-top: 32px; background: #fff; border-color: #fff; color: #111; font: 600 11px TashkeelFrutiger, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+#familyPage .family-price button:hover { background: var(--tashkeel-yellow); border-color: var(--tashkeel-yellow); }
+#familyPage #youngTerms { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr); gap: clamp(45px, 8vw, 130px); align-items: start; padding-block: clamp(70px, 7vw, 110px); }
+#familyPage .family-terms-heading .eyebrow::before { content: '◆'; color: var(--tashkeel-yellow); margin-right: 9px; }
+#familyPage .family-terms-heading h2 { margin-bottom: 16px; }
+#familyPage .family-terms-heading p { max-width: 310px; font: 400 17px/1.6 TashkeelFresco, Georgia, serif; }
+#familyPage .family-terms-content { border-top: 1px solid #aaa; padding-top: 20px; }
+#familyPage .family-terms-content > p { max-width: 700px; margin: 0 0 16px; color: #4d4d4d; line-height: 1.7; }
+#familyPage .family-terms-content details { max-width: none; border-bottom: 1px solid #d6d6d3; }
+#familyPage .family-terms-content summary { display: flex; align-items: center; justify-content: space-between; min-height: 66px; list-style: none; font: 400 18px/1.3 TashkeelFresco, Georgia, serif; }
+#familyPage .family-terms-content summary::-webkit-details-marker { display: none; }
+#familyPage .family-terms-content summary::after { content: '+'; display: grid; place-items: center; width: 30px; height: 30px; flex: 0 0 30px; border: 1px solid #bbb; border-radius: 50%; font: 400 20px/1 TashkeelFrutiger, sans-serif; }
+#familyPage .family-terms-content details[open] summary::after { content: '−'; background: #111; border-color: #111; color: #fff; }
+#familyPage .family-terms-content details > p, #familyPage .family-terms-content details > ul { margin: 0 0 22px; color: #555; line-height: 1.65; }
+@media (max-width: 800px) {
+  #familyPage .familycontent, #familyPage #youngTerms { grid-template-columns: 1fr; gap: 32px; }
+  #familyPage .family-facts { gap: 16px; }
+  #familyPage .family-facts strong { font-size: 17px; }
+  #familyPage #youngTerms { padding-block: 55px; }
+}
+@media (max-width: 480px) {
+  #familyPage .family-facts { grid-template-columns: 1fr; gap: 18px; margin-top: 30px; }
+  #familyPage .family-facts strong { margin-top: 8px; }
+}
+#familyPage { overflow-x: clip; }
+
+/* Keep the programme section open and align its action with the portal buttons. */
+#familyPage .familycontent { background: #fff; padding-inline: 0; border-bottom: 1px solid #e1e1de; }
+#familyPage .family-price button { justify-content: center; text-align: center; }
+@media (max-width: 800px) {
+  #familyPage .familycontent { padding-inline: 0; }
+}
+/* Align the programme copy with its heading without an extra divider. */
+#familyPage .family-terms-content { border-top: 0; padding-top: 0; }
+/* Slightly stronger ticks improve scanning without changing the accent colour. */
+#memberships .package-benefits .benefit svg,
+#parentCards .package-benefits .benefit svg { width: 17px; height: 17px; flex: 0 0 17px; }
+#memberships .package-benefits .benefit svg path,
+#parentCards .package-benefits .benefit svg path { stroke-width: 2.3; }
+/* Keep accordion labels and circular controls vertically aligned. */
+#familyPage .family-terms-content summary { display: flex; align-items: center; gap: 20px; }
+#familyPage .family-terms-content summary::after { margin-left: auto; flex: 0 0 30px; align-self: center; }
+#familyPage .family-terms-content summary::after {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 2px;
+  line-height: 1;
+  text-align: center;
+}
+/* Draw the plus and minus as centered strokes, independent of font metrics. */
+#familyPage .family-terms-content summary::after,
+#familyPage .family-terms-content details[open] summary::after {
+  content: '';
+  padding: 0;
+  background-image: linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+  background-position: center;
+  background-size: 12px 1.5px, 1.5px 12px;
+  background-repeat: no-repeat;
+}
+#familyPage .family-terms-content details[open] summary::after {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 12px 1.5px;
+}
+
+/* Disclosure rows on the light membership cards match the comparison cards. */
+#memberships .cardbody .card-privileges, #parentCards .cardbody .card-privileges,
+#memberships .cardbody .card-conditions, #parentCards .cardbody .card-conditions { margin: 0; border-top: 1px solid #dededb; }
+#memberships .cardbody .card-privileges summary, #parentCards .cardbody .card-privileges summary,
+#memberships .cardbody .card-conditions summary, #parentCards .cardbody .card-conditions summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 54px; padding: 12px 0; list-style: none; cursor: pointer; font: 400 13px/1.4 TashkeelFrutiger, sans-serif; }
+#memberships .cardbody .card-privileges summary::-webkit-details-marker, #parentCards .cardbody .card-privileges summary::-webkit-details-marker,
+#memberships .cardbody .card-conditions summary::-webkit-details-marker, #parentCards .cardbody .card-conditions summary::-webkit-details-marker { display: none; }
+#memberships .cardbody .card-privileges summary::after, #parentCards .cardbody .card-privileges summary::after,
+#memberships .cardbody .card-conditions summary::after, #parentCards .cardbody .card-conditions summary::after { content: '+'; font: 400 20px/1 TashkeelFrutiger, sans-serif; }
+#memberships .cardbody .card-privileges[open] summary::after, #parentCards .cardbody .card-privileges[open] summary::after,
+#memberships .cardbody .card-conditions[open] summary::after, #parentCards .cardbody .card-conditions[open] summary::after { content: '−'; }
+#memberships .cardbody .card-conditions p, #parentCards .cardbody .card-conditions p { margin: 0 0 12px; color: #555; font-size: 12px; line-height: 1.6; }
+/* Separate the benefit list from the first disclosure row. */
+#memberships .package-benefits > .benefit + details,
+#parentCards .package-benefits > .benefit + details { margin-top: 20px; }
+
+/* Clearer membership-card hierarchy, with pricing grouped as one unit. */
+#memberships .cardbody .label, #parentCards .cardbody .label { color: #565656; font-size: 10px; font-weight: 600; letter-spacing: .1em; margin-bottom: 15px; }
+#memberships .cardbody h3, #parentCards .cardbody h3 { min-height: 0; color: #111; font: 400 25px/1.2 TashkeelFrutiger, 'Helvetica Neue', sans-serif; letter-spacing: -.02em; }
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description { margin-top: 12px; min-height: 66px; color: #565656; font-size: 14px; line-height: 1.6; }
+#memberships .package-price, #parentCards .package-price { padding: 18px 0 22px; border-bottom: 1px solid #dededb; }
+#memberships .fee, #parentCards .fee { font-size: clamp(32px, 2.2vw, 40px); font-weight: 400; letter-spacing: -.025em; line-height: 1.12; }
+#memberships .fee small, #parentCards .fee small { margin-top: 9px; color: #646464; font-size: 12px; line-height: 1.5; letter-spacing: 0; }
+#memberships .package-picker, #parentCards .package-picker { margin-top: 20px; }
+#memberships .package-picker > span:first-child, #parentCards .package-picker > span:first-child { color: #333; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+@media (max-width: 800px) {
+  #memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 0; }
+  #memberships .package-price, #parentCards .package-price { padding-top: 24px; }
+}
+
+/* Visible period choices for the short Basic Membership options. */
+#memberships .period-options, #parentCards .period-options { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+#memberships .period-options button, #parentCards .period-options button { min-width: 0; min-height: 48px; padding: 8px 4px; border: 1px solid #c9c7c2; border-radius: 3px; background: #fff; color: #222; font: 400 12px/1.3 TashkeelFrutiger, sans-serif; letter-spacing: 0; }
+#memberships .period-options button[aria-pressed=true], #parentCards .period-options button[aria-pressed=true] { background: #111; border-color: #111; color: #fff; }
+@media (hover:hover) { #memberships .period-options button:not([aria-pressed=true]):hover, #parentCards .period-options button:not([aria-pressed=true]):hover { border-color: #111; background: #f4f4f2; } }
+@media (max-width: 420px) { #memberships .period-options, #parentCards .period-options { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Refine the card introduction and price hierarchy. */
+#memberships .cardbody .label, #parentCards .cardbody .label { margin-bottom: 12px; }
+#memberships .cardbody h3, #parentCards .cardbody h3 { font-size: 25px; font-weight: 600; line-height: 1.22; letter-spacing: -.02em; }
+#memberships .cardbody .card-description, #parentCards .cardbody .card-description { margin-top: 10px; min-height: 52px; line-height: 1.55; }
+#memberships .package-price, #parentCards .package-price { padding-top: 12px; padding-bottom: 20px; }
+#memberships .fee, #parentCards .fee { font-size: clamp(33px, 2.25vw, 40px); font-weight: 400; line-height: 1.1; }
+#memberships .fee small, #parentCards .fee small { margin-top: 8px; }
+@media (max-width: 800px) {
+  #memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 0; }
+  #memberships .package-price, #parentCards .package-price { padding-top: 22px; }
+}
+@media (min-width: 801px) and (max-width: 1400px) {
+  #memberships .cardbody h3, #parentCards .cardbody h3 { min-height: 2.44em; }
+  #memberships .cardbody .card-description, #parentCards .cardbody .card-description { min-height: 4.65em; }
+}
+/* Separate package details from the fee note. */
+#memberships .fee small, #parentCards .fee small { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; }
+#memberships .fee .fee-period, #parentCards .fee .fee-period { color: #333; }
+#memberships .fee .fee-separator, #parentCards .fee .fee-separator { color: #a09c95; }
+
+/* Place the package note beside the price, following the pricing reference. */
+#memberships .fee, #parentCards .fee { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 10px; row-gap: 7px; }
+#memberships .fee small, #parentCards .fee small { display: inline-flex; align-items: baseline; flex-wrap: wrap; margin: 0; gap: 3px 7px; font-size: 12px; line-height: 1.45; letter-spacing: 0; }
+
+
+/* Membership actions echo the shop's compact, tracked labels. */
+#memberships .card-apply.application-action, #parentCards .card-apply.application-action,
+#memberships .cardactions button, #parentCards .cardactions button {
+  font-family: TashkeelFrutiger, 'Helvetica Neue', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+/* Three duration options share the row evenly. */
+#memberships .period-options:has(button:nth-child(3):last-child),
+#parentCards .period-options:has(button:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Application selection: clearer hierarchy for the chosen package and fee. */
+#journey .journeysummary { padding: 28px !important; background: #fff !important; border: 1px solid #dfded9 !important; border-top: 3px solid #3299cf !important; border-radius: 4px; }
+#journey .journeysummary > .eyebrow { margin-bottom: 14px; }
+#journey .journeysummary h3 { margin-bottom: 24px; font: 400 25px/1.18 TashkeelFresco, Georgia, serif; }
+#journey .summary-period { padding: 18px 0; border-top: 1px solid #deddd9; }
+#journey .summary-period span, #journey .summary-price > span { color: #636363; font-size: 11px; letter-spacing: .03em; }
+#journey .summary-period strong { margin-top: 7px; font-size: 15px; font-weight: 600; }
+#journey .summary-price { margin: 0 0 18px; padding: 18px; background: #f4f3f0; border: 0; }
+#journey .summary-price .summaryfee { margin-top: 8px; font-size: 31px; }
+#journey .journeysummary > .status-note { display: block; margin: 0 0 16px; }
+#journey .journeysummary .selection-terms .note { margin: 0 0 16px; color: #555; font-size: 12px; line-height: 1.6; }
+#journey .journeysummary .pending-details summary { min-height: 54px; cursor: pointer; }
+#journey .journeysummary > .note { margin: 16px 0; color: #555; line-height: 1.6; }
+#journey .journeysummary > .backlink { padding-inline: 0; text-underline-offset: 4px; }
+@media (max-width: 800px) { #journey .journeysummary { padding: 22px !important; } }
+
+/* Consistent type scale and spacing in the application selection card. */
+#journey .journeysummary { padding: 26px 28px 22px !important; }
+#journey .journeysummary > .eyebrow { margin-bottom: 15px; font-weight: 600; line-height: 1.4; }
+#journey .journeysummary h3 { margin: 0 0 22px; font-size: 24px; line-height: 1.25; font-weight: 400; }
+#journey .summary-period { padding: 16px 0 18px; }
+#journey .summary-period span, #journey .summary-price > span { font-size: 12px; line-height: 1.45; letter-spacing: 0; }
+#journey .summary-period strong { margin-top: 6px; font-size: 14px; line-height: 1.45; font-weight: 400; }
+#journey .summary-price { margin: 0 0 20px; padding: 17px 18px; }
+#journey .summary-price .summaryfee { margin: 7px 0 0; font-size: 30px; line-height: 1.15; font-weight: 400; }
+#journey .journeysummary .pending-details summary { min-height: 52px; font-size: 13px; font-weight: 400; }
+#journey .journeysummary .selection-terms .note, #journey .journeysummary > .note { margin: 16px 0; font-size: 12px; line-height: 1.6; }
+#journey .journeysummary hr { margin: 18px 0 12px; }
+#journey .journeysummary > .backlink { min-height: 44px; font-size: 13px; font-weight: 400; }
+@media (max-width: 800px) { #journey .journeysummary { padding: 22px !important; } }
+
+/* Center each application step and join circles at their midline. */
+#journey .journeysteps button, #journey .journeysteps button:disabled,
+#journey .journeysteps button.done, #journey .journeysteps button.current { align-items: center; text-align: center; padding: 0 8px; }
+#journey .journeysteps button::before { left: calc(50% + 18px); right: calc(-50% + 18px); }
+#journey .journeysteps button span, #journey .journeysteps button.current span,
+#journey .journeysteps button.done span { margin: 0 auto 12px; }
+@media (min-width: 801px) { #journey .journeysteps button:last-child { flex: 1 1 0; min-width: 0; padding: 0 8px; } }
+/* Keep equal step widths, including disabled steps, for balanced outer spacing. */
+@media (min-width: 801px) {
+  #journey .journeysteps button, #journey .journeysteps button:disabled,
+  #journey .journeysteps button.done, #journey .journeysteps button.current,
+  #journey .journeysteps button:last-child { flex: 1 1 0; min-width: 0; }
+}
+
+/* Center the application pathway dialog like the other membership popups. */
+.overlay:has(.pathway-drawer) { justify-content: center; align-items: center; padding: 24px; background: rgba(0,0,0,.65); }
+.overlay .pathway-drawer { width: min(680px, 100%); height: auto; max-height: calc(100dvh - 48px); padding: 0; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-radius: 16px; box-shadow: 0 20px 70px #0005; }
+.pathway-drawer .drawerhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; margin: 0; padding: 18px 28px; background: #fff; border-bottom: 1px solid #e8e7e4; }
+.pathway-drawer .drawerhead .eyebrow { margin: 0; color: #555; }
+.pathway-drawer .drawerhead .eyebrow::before { content: '◆'; margin-right: 10px; color: #111; font-size: 14px; }
+.pathway-drawer .drawerhead button { width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: #f2f2f0; font-size: 18px; }
+.pathway-drawer #drawerContent { padding: 28px; }
+.pathway-drawer #drawerContent h2 { margin: 0 0 8px; }
+.pathway-drawer #drawerContent > p { margin: 8px 0 18px; }
+.pathway-drawer #drawerContent .disclaimer { margin: 18px 0 22px; }
+.pathway-drawer #drawerContent > button { width: 100%; }
+@media (max-width: 600px) {
+  .overlay:has(.pathway-drawer) { padding: 16px; }
+  .overlay .pathway-drawer { max-height: calc(100dvh - 32px); }
+  .pathway-drawer .drawerhead { padding: 14px 20px; }
+  .pathway-drawer #drawerContent { padding: 24px 20px; }
+}
+
+/* Pathway and studio configuration share the centered membership dialog. */
+.overlay:has(.pathway-drawer), .overlay:has(.studio-booking-drawer) { position: fixed; inset: 0; justify-content: center; align-items: center; padding: 24px; background: rgba(0,0,0,.65); }
+.overlay .pathway-drawer, .overlay .studio-booking-drawer { margin: auto; height: auto; max-height: calc(100dvh - 48px); padding: 0; overflow-y: auto; background: #fff; border-radius: 16px; box-shadow: 0 20px 70px #0005; }
+.overlay .studio-booking-drawer { width: min(900px, 100%); }
+.studio-booking-drawer .drawerhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; margin: 0; padding: 18px 28px; background: #fff; border-bottom: 1px solid #e8e7e4; }
+.studio-booking-drawer .drawerhead .eyebrow { margin: 0; color: #555; }
+.studio-booking-drawer .drawerhead .eyebrow::before { content: '◆'; margin-right: 10px; color: #111; font-size: 14px; }
+.studio-booking-drawer .drawerhead button { width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: #f2f2f0; font-size: 18px; }
+.studio-booking-drawer #drawerContent { padding: 28px; }
+.studio-booking-drawer #drawerContent h2 { margin: 0 0 8px; }
+.studio-booking-drawer #drawerContent > p { max-width: 680px; margin: 8px 0; line-height: 1.55; }
+.pathway-drawer .disclaimer { background: #f4f3f0; padding: 14px 16px; }
+.pathway-drawer .pathway-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.pathway-drawer #drawerContent .pathway-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-height: 128px; padding: 20px; border: 1px solid #d5d3ce; border-radius: 8px; background: #fff; color: #111; text-align: left; }
+.pathway-drawer .pathway-choice strong { font: 400 20px/1.25 TashkeelFresco, Georgia, serif; }
+.pathway-drawer .pathway-choice span { color: #555; font: 400 13px/1.5 TashkeelFrutiger, sans-serif; }
+@media (hover:hover) { .pathway-drawer #drawerContent .pathway-choice:hover { border-color: #111; background: #f8f8f6; } }
+.studio-booking-drawer #studioBookingForm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 20px 28px; margin-top: 22px; align-items: start; }
+.studio-booking-drawer #studioBookingForm label:first-child { margin-top: 0; }
+.studio-booking-drawer .studio-quantities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.studio-booking-drawer #bookingQuote { background: #f4f3f0; padding: 18px 20px; }
+.studio-booking-drawer #bookingQuote .studio-quote > p:first-child { margin-top: 0; }
+.studio-booking-drawer #studioBookingForm > button[type=submit] { grid-column: 1 / -1; background: #111; border-color: #111; color: #fff; }
+@media (max-width: 700px) {
+  .overlay:has(.pathway-drawer), .overlay:has(.studio-booking-drawer) { padding: 16px; }
+  .overlay .pathway-drawer, .overlay .studio-booking-drawer { max-height: calc(100dvh - 32px); }
+  .pathway-drawer .pathway-choices, .studio-booking-drawer #studioBookingForm { grid-template-columns: 1fr; }
+  .pathway-drawer #drawerContent .pathway-choice { min-height: 0; }
+  .studio-booking-drawer .drawerhead { padding: 14px 20px; }
+  .studio-booking-drawer #drawerContent { padding: 24px 20px; }
+}
+@media (min-width: 701px) and (max-height: 800px) {
+  .studio-booking-drawer .drawerhead { padding-block: 10px; }
+  .studio-booking-drawer #drawerContent { padding-block: 20px; }
+  .studio-booking-drawer #studioBookingForm { margin-top: 16px; gap: 14px 28px; }
+  .studio-booking-drawer #bookingQuote { padding-block: 12px; }
+  .studio-booking-drawer #bookingQuote .note { margin-top: 10px; }
+}
+/* Keep pathway choices legible on hover and keyboard focus. */
+@media (hover: hover) {
+  .pathway-drawer #drawerContent .pathway-choice:hover { background: #f3f2ef; border-color: #333; color: #111; }
+  .pathway-drawer #drawerContent .pathway-choice:hover strong { color: #111; }
+  .pathway-drawer #drawerContent .pathway-choice:hover span { color: #454545; }
+}
+/* Bring the end steps closer to the form edges without clipping their labels. */
+@media (min-width: 801px) {
+  #journey .journeysteps { position: relative; }
+  #journey .journeysteps::before { content: ''; position: absolute; top: 23px; left: 6.25%; right: 6.25%; height: 1px; background: #d3d2ce; }
+  #journey .journeysteps button::before { display: none; }
+  #journey .journeysteps button:first-child, #journey .journeysteps button:first-child:disabled,
+  #journey .journeysteps button:first-child.current, #journey .journeysteps button:first-child.done,
+  #journey .journeysteps button:last-child, #journey .journeysteps button:last-child:disabled,
+  #journey .journeysteps button:last-child.current, #journey .journeysteps button:last-child.done { flex: .5 1 0; }
+}
+@media (min-width: 801px) {
+  #journey .journeysteps::before { left: 5%; right: 5%; }
+  #journey .journeysteps button:first-child, #journey .journeysteps button:first-child:disabled,
+  #journey .journeysteps button:first-child.current, #journey .journeysteps button:first-child.done,
+  #journey .journeysteps button:last-child, #journey .journeysteps button:last-child:disabled,
+  #journey .journeysteps button:last-child.current, #journey .journeysteps button:last-child.done { flex-grow: .375; }
+}
+/* Evenly space the step markers while keeping the end labels near the edges. */
+@media (min-width: 801px) {
+  #journey .journeysteps { width: 112.5%; margin-left: -6.25%; overflow: visible; }
+  #journey .journeysteps::before { left: 10%; right: 10%; }
+  #journey .journeysteps button, #journey .journeysteps button:disabled,
+  #journey .journeysteps button.current, #journey .journeysteps button.done,
+  #journey .journeysteps button:first-child, #journey .journeysteps button:first-child:disabled,
+  #journey .journeysteps button:first-child.current, #journey .journeysteps button:first-child.done,
+  #journey .journeysteps button:last-child, #journey .journeysteps button:last-child:disabled,
+  #journey .journeysteps button:last-child.current, #journey .journeysteps button:last-child.done { flex: 1 1 0; min-width: 0; }
+}
+/* Make the selected total easier to pick out in the summary. */
+#journey .summary-price { background: #f2f1ed; border-left: 3px solid #e8a400; padding-left: 16px; }
+#journey .summary-price > span { color: #555; font-weight: 600; }
+#journey .summary-price .summaryfee { color: #111; font-size: 32px; }
+#journey .summary-price { background: #111; border-left: 0; padding-left: 18px; }
+#journey .summary-price > span { color: #dedede; }
+#journey .summary-price .summaryfee { color: #fff; }
+/* Tighten the selection summary's supporting information. */
+#journey .summary-period { padding-block: 14px 15px; }
+#journey .journeysummary .pending-details summary { min-height: 48px; }
+#journey .journeysummary .pending-details + .note { margin-top: 8px; }
+
+/* Studio configuration: improve field rhythm and make the total easy to scan. */
+.studio-booking-drawer #studioBookingForm { column-gap: 32px; }
+.studio-booking-drawer .studio-booking-fields > label { margin: 0 0 8px; font: 600 13px/1.4 TashkeelFrutiger, sans-serif; }
+.studio-booking-drawer .studio-quantities { gap: 14px; margin-top: 20px; }
+.studio-booking-drawer .studio-quantities label { margin: 0 0 8px !important; font: 600 13px/1.4 TashkeelFrutiger, sans-serif; }
+.studio-booking-drawer #studioBookingForm input, .studio-booking-drawer #studioBookingForm select { min-height: 48px; font: 400 14px/1.4 TashkeelFrutiger, sans-serif; }
+.studio-booking-drawer .studio-booking-fields > .note { margin-top: 14px; color: #606060; font-size: 12px; line-height: 1.6; }
+.studio-booking-drawer #bookingQuote { padding: 20px; background: #f4f3f0; }
+.studio-booking-drawer .studio-quote > p:first-child { margin-bottom: 16px; color: #555; line-height: 1.5; }
+.studio-booking-drawer .studio-line { padding: 12px 0; border-top: 1px solid #dbdad5; }
+.studio-booking-drawer .studio-line small { margin-top: 5px; color: #666; }
+.studio-booking-drawer .studio-total { margin-top: 8px; padding: 16px; background: #111; color: #fff; border: 0; }
+.studio-booking-drawer .studio-total span, .studio-booking-drawer .studio-total strong { color: #fff; }
+.studio-booking-drawer .studio-total small { color: #dedede; }
+.studio-booking-drawer #bookingQuote .note { margin: 14px 0 0; color: #555; line-height: 1.55; }
+.studio-booking-drawer #studioBookingForm > button[type=submit] { min-height: 50px; font: 600 11px TashkeelFrutiger, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+@media (min-width: 701px) and (max-height: 800px) { .studio-booking-drawer #bookingQuote { padding-block: 14px; } }
+/* Tashkeel Nad Al Sheba exterior, sourced from the Tashkeel About page. */
+#journey .application-banner-image { background-image: url('assets/tashkeel-about-exterior.jpg'); background-position: center 48%; }
+/* Align the connector with the first and last marker for any step count. */
+@media (min-width: 801px) {
+  #journey .journeysteps::before { left: calc(50% / var(--step-count, 5)); right: calc(50% / var(--step-count, 5)); }
+}
+/* Surface the space information from the original comparison table. */
+#compare .compare-space { padding: 12px 0; margin: 0 0 18px; border-top: 1px solid #343434; border-bottom: 1px solid #343434; }
+#compare .compare-space span { display: block; color: #bdbdbd; font-size: 11px; letter-spacing: .04em; margin-bottom: 5px; }
+#compare .compare-space strong { display: block; color: #fff; font: 400 13px/1.45 TashkeelFrutiger, sans-serif; }
+/* Compact space details without extra divider lines. */
+#compare .compare-space { border: 0; padding: 0; margin: 4px 0 18px; }
+#compare .compare-space span { margin-bottom: 4px; color: #aaa; font-size: 11px; }
+#compare .compare-space strong { color: #f3f3f3; font-size: 13px; line-height: 1.4; }
+/* Place the space detail directly beneath each comparison title. */
+#compare .compare-space { display: flex; align-items: flex-start; gap: 8px; min-height: 20px; margin: 7px 0 12px; }
+#compare .compare-space::before { content: ''; flex: 0 0 6px; width: 6px; height: 6px; margin-top: 6px; background: #3299cf; transform: rotate(45deg); }
+#compare .compare-space strong { color: #bdbdbd; font: 400 12px/1.45 TashkeelFrutiger, sans-serif; }
+/* Creative studio photograph from Tashkeel's facilities page. */
+#journey .application-banner-image { background-image: url('assets/tashkeel-creative-studio.jpg'); background-position: center 55%; }
+#journey .application-banner-image { background-image: url('assets/tashkeel-studio-making.jpg'); background-position: center 58%; }
+/* Keep neighboring tab underline segments continuous. */
+#memberships .tabs { gap: 0; }
+/* Give expanded privileges room before the next divider. */
+#memberships .card-privileges[open] .benefit,
+#parentCards .card-privileges[open] .benefit { margin-bottom: 20px; }
+/* Align programme copy with the full width of its accordion column. */
+#familyPage .family-terms-content > p { max-width: none; }
+
+/* Editorial comparison matrix, matching the supplied table reference. */
+#compare { background: #111210; color: #f6f5f1; padding: 64px 0; }
+#compare > .wrap { display: block; }
+#compare > .wrap > .eyebrow { color: #e2e2de; font-size: 10px; letter-spacing: .16em; margin: 0 0 8px; }
+#compare .head { display: grid; grid-template-columns: 1fr minmax(240px, 340px); gap: 48px; align-items: center; margin: 0 0 30px; }
+#compare .head h2 { font: 400 clamp(40px, 4.5vw, 60px)/1.05 TashkeelFresco, Georgia, serif; letter-spacing: -.035em; }
+#compare .head p { margin: 0; max-width: 340px; font: 400 14px/1.5 TashkeelFrutiger, sans-serif; color: #e1e1dc; }
+#compare > .wrap > .compare-controls { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 20px; border: 0; padding: 0; margin: 0 0 28px; }
+#compare .compare-dropdown, #compare > .wrap > .compare-controls .compare-dropdown { width: min(100%, 360px); }
+#compare .compare-dropdown summary { min-height: 42px; padding: 9px 12px; border-radius: 0; background: transparent; border-color: #555650; font-size: 12px; }
+#compare > .wrap > .comparison-scroll { margin: 0; padding: 0; border: 0; overflow-x: auto; background: transparent; scrollbar-color: #666 #222; }
+#compare .compare-matrix { width: 100%; min-width: 800px; border-collapse: collapse; table-layout: fixed; color: #f6f5f1; font-size: 13px; line-height: 1.4; }
+#compare .compare-matrix th, #compare .compare-matrix td { border-right: 1px solid #4a4b46; border-bottom: 1px solid #4a4b46; padding: 10px 16px; text-align: left; vertical-align: middle; font-weight: 400; overflow-wrap: break-word; }
+#compare .compare-matrix tr > :last-child { border-right: 0; padding-right: 0; }
+#compare .compare-matrix tr > :first-child { width: 21%; padding-left: 0; }
+#compare .compare-matrix thead th { font: 400 19px/1.12 TashkeelFresco, Georgia, serif; padding-top: 0; padding-bottom: 18px; border-bottom-color: #b0b1aa; vertical-align: bottom; }
+#compare .compare-matrix tbody th { font-size: 12px; color: #e6e6e0; }
+#compare .matrix-price { font-size: 15px; font-weight: 400; white-space: nowrap; }
+#compare .compare-check { font: 400 20px/1 sans-serif; }
+#compare .compare-matrix-caption { text-align: left; font: 400 25px/1.2 TashkeelFresco, Georgia, serif; margin: 0 0 24px; color: #fff; }
+#compare .compare-matrix-group + .compare-matrix-group { margin-top: 40px; }
+#compare .matrix-package { width: 100%; min-height: 44px; padding: 8px; border: 1px solid #65665f; background: #1c1d19; color: #fff; color-scheme: dark; font-size: 12px; }
+#compare .matrix-package-row td { vertical-align: top; padding-top: 16px; padding-bottom: 16px; }
+#compare .compare-matrix .status-note { display: block; color: #e8cf98; margin: 8px 0 0; font-size: 11px; }
+#compare .matrix-actions { display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
+#compare .matrix-actions button { min-height: 42px; font-size: 12px; padding: 8px 10px; border-radius: 0; }
+#compare .matrix-actions .primary { display: flex; justify-content: space-between; align-items: center; background: #f5f5ef; border-color: #f5f5ef; color: #111; }
+#compare .matrix-actions .primary:hover { background: #dcdcd5; border-color: #dcdcd5; }
+#compare .matrix-actions .matrix-details { color: #e5e5de; background: transparent; border-color: transparent; text-decoration: underline; text-underline-offset: 4px; }
+#compare .matrix-actions .matrix-details:hover { color: #fff; background: #292a25; }
+#compare .compare-matrix .matrix-action-row > * { border-bottom: 0; padding-top: 16px; padding-bottom: 0; }
+#compare > .wrap > .note { color: #b3b4ac; font-size: 11px; max-width: 850px; margin: 24px 0 0; }
+#compare .compare-mobile-hint { display: none; }
+@media(max-width: 900px) {
+ #compare { padding: 48px 0; }
+ #compare .head { grid-template-columns: 1fr; gap: 16px; }
+ #compare .head p { max-width: 440px; }
+ #compare .compare-mobile-hint { display: block; color: #b3b4ac; font-size: 11px; margin: 0 0 12px; }
+ #compare .compare-matrix tr > :first-child { position: sticky; left: 0; z-index: 1; background: #111210; width: 150px; padding-right: 12px; }
+ #compare .compare-matrix { min-width: 860px; }
+}
+@media(max-width: 600px) {
+ #compare > .wrap > .compare-controls { flex-direction: column; align-items: stretch; gap: 10px; }
+ #compare .compare-dropdown, #compare > .wrap > .compare-controls .compare-dropdown { width: 100%; }
+}
+
+/* Connected membership-period control from the supplied reference. */
+#memberships .period-options, #parentCards .period-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2px;
+  padding: 4px;
+  border-radius: 7px;
+  background: #f2f2f2;
+}
+#memberships .period-options button, #parentCards .period-options button {
+  min-width: 0;
+  min-height: 40px;
+  padding: 8px 2px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #171717;
+  font: 400 12px/1.3 TashkeelFrutiger, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+#memberships .period-options button[aria-pressed=true], #parentCards .period-options button[aria-pressed=true] {
+  background: #171717;
+  color: #fff;
+}
+#memberships .period-options button:focus-visible, #parentCards .period-options button:focus-visible {
+  outline: 2px solid #3299cf;
+  outline-offset: 1px;
+}
+@media (hover:hover) {
+  #memberships .period-options button:not([aria-pressed=true]):hover,
+  #parentCards .period-options button:not([aria-pressed=true]):hover {
+    background: #e5e5e5;
+  }
+}
+
+/* Separate studio size and duration choices. */
+#memberships .studio-picker, #parentCards .studio-picker { display: grid; gap: 16px; }
+.studio-picker fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.studio-picker legend { padding: 0; margin-bottom: 12px; font-size: 13px; color: #222; }
+.studio-picker .studio-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.studio-picker .studio-options button { min-width: 0; min-height: 56px; padding: 12px 8px; border: 0; border-radius: 0; background: #f4f4f4; color: #191919; font: 600 21px/1.2 TashkeelFrutiger, sans-serif; letter-spacing: 0; }
+.studio-picker .studio-options button[aria-pressed=true] { background: #171717; color: #fff; }
+.studio-picker .studio-periods button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 75px; }
+.studio-picker .studio-periods strong { font: inherit; }
+.studio-picker .studio-periods span { font-size: 12px; font-weight: 400; color: #777; }
+.studio-picker .studio-periods button[aria-pressed=true] span { color: #fff; }
+.studio-picker .studio-options button:disabled { opacity: .4; cursor: not-allowed; }
+.studio-picker .studio-options button:focus-visible { outline: 2px solid #3299cf; outline-offset: 2px; }
+@media (hover:hover) { .studio-picker .studio-options button:not(:disabled):not([aria-pressed=true]):hover { background: #e6e6e6; } }
+
+/* No empty footer spacing after removing draft-status labels. */
+#memberships .card-footer:empty, #parentCards .card-footer:empty { display: none; }
+
+/* Combined studio-package choices from the latest reference. */
+.studio-picker .studio-package-options { grid-template-columns: repeat(var(--package-count), minmax(0, 1fr)); gap: 5px; }
+.studio-picker .studio-package-options button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 64px; padding: 10px 4px; background: #f2f2f2; }
+.studio-picker .studio-package-options strong { font-size: 17px; font-weight: 600; white-space: nowrap; }
+.studio-picker .studio-package-options span { font-size: 12px; line-height: 1.3; font-weight: 400; color: #777; white-space: nowrap; }
+.studio-picker .studio-package-options button[aria-pressed=true] { background: #171717; }
+.studio-picker .studio-package-options button[aria-pressed=true] span { color: #ddd; }
+
+/* Keep membership disclosures together at the bottom of every card. */
+#memberships .cardbody .package-benefits,
+#parentCards .cardbody .package-benefits {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+#memberships .cardbody .package-benefits > .benefit,
+#parentCards .cardbody .package-benefits > .benefit {
+  margin-bottom: 20px;
+}
+#memberships .cardbody .package-benefits > .benefit + details,
+#parentCards .cardbody .package-benefits > .benefit + details {
+  margin-top: auto;
+}
+
+/* Directional arrow supplied by the user; inherits each control's colour. */
+.direction-arrow {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  vertical-align: middle;
+  background-color: currentColor;
+  -webkit-mask: url('assets/arrow-right.png') center / contain no-repeat;
+  mask: url('assets/arrow-right.png') center / contain no-repeat;
+}
+.compare-mobile-hint .direction-arrow { width: 20px; height: 20px; margin-left: 4px; }
+
+/* Tashkeel's shared site frame, header and contact footer. */
+:root { --page-gutter: 60px; }
+body { background: #f7f7f7 url('assets/site-background.png') repeat; border-top: 4px solid #333; }
+.site-shell { width: 100%; max-width: 1500px; margin-inline: auto; background: #fff; }
+.brand-header { display: grid; grid-template-columns: 392px minmax(0,1fr); min-height: 158px; background: #fff; border-bottom: 2px solid #f2f2f2; position: relative; z-index: 20; }
+.brand-header a { color: #171717; text-decoration: none; }
+.brand-header a:hover { color: #3299cf; }
+.brand-logo { display: flex; justify-content: center; align-items: center; padding: 24px 45px; border-right: 2px solid #f7f7f7; }
+.brand-logo img { display: block; width: 250px; height: auto; max-width: 100%; }
+.brand-navigation { min-width: 0; }
+.brand-utility { min-height: 76px; display: flex; justify-content: space-between; gap: 20px; padding: 0 16px; border-bottom: 2px solid #f7f7f7; }
+.brand-utility nav { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.brand-utility a { font: 300 15px/1.4 TashkeelFrutiger, sans-serif; white-space: nowrap; }
+.brand-utility .brand-tools { gap: 24px; flex-shrink: 0; }
+.brand-tools a, .brand-tools span { font-size: 13px; }
+.brand-tools svg { display: block; }
+.brand-primary-row { min-height: 80px; padding: 0 30px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand-primary { display: flex; align-items: center; gap: 24px; font: 400 20px/1.3 TashkeelFresco, Georgia, serif; }
+.brand-primary > a, .brand-primary summary { white-space: nowrap; }
+.brand-workshops { position: relative; }
+.brand-workshops summary { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; }
+.brand-workshops summary::-webkit-details-marker, .brand-search summary::-webkit-details-marker { display: none; }
+.brand-workshops summary span { width: 8px; height: 8px; border-right: 1px solid; border-bottom: 1px solid; transform: rotate(45deg); margin-top: -4px; }
+.brand-workshops > div { position: absolute; top: calc(100% + 16px); left: -16px; min-width: 180px; background: #fff; border: 1px solid #eee; box-shadow: 0 8px 20px #0001; padding: 8px; }
+.brand-workshops > div a { display: block; padding: 10px; }
+.brand-workshops > div a:hover { background: #f5f5f5; }
+.brand-search { position: relative; margin-left: auto; }
+.brand-search summary { width: 28px; height: 28px; display: grid; place-items: center; color: #fff; background: #e4e4e4; border-radius: 50%; cursor: pointer; list-style: none; }
+.brand-search summary:hover { background: #777; }
+.brand-search form { position: absolute; right: 0; top: 42px; display: flex; width: 340px; padding: 12px; background: #fff; border: 1px solid #ddd; box-shadow: 0 8px 20px #0001; }
+.brand-search input { min-width: 0; width: 100%; padding: 8px 10px; border: 1px solid #bbb; }
+.brand-search button { min-height: 44px; padding: 8px 12px; background: #111; color: #fff; }
+.brand-menu-toggle { display: none; }
+.membership-subnav .portal-nav .wrap { min-height: 60px; gap: 24px; padding-block: 8px; }
+.membership-subnav .portal-links { justify-content: flex-start; }
+.membership-subnav .portal-nav .wrap > button { min-height: 38px; }
+.site-shell .footer { min-height: 411px; padding: 0 0 60px; border-top: 4px solid #f7f7f7; background: #000; }
+.site-shell .footer-heading { width: 100%; padding: 25px 20px; border-bottom: 1px solid #343434; }
+.site-shell .footer-heading h2 { font: 400 24px/1.3 TashkeelFresco, Georgia, serif; }
+.site-shell .footer-content { width: 100%; padding: 28px 15px 0; display: grid; grid-template-columns: 25% 26% 1fr; gap: 0; }
+.site-shell .footer-content p, .site-shell .footer-content a, .site-shell .footer-content strong { font-size: 17px; line-height: 1.55; }
+.site-shell .footer-content > div:last-child { padding-top: 26px; }
+.site-shell .footer-credit { width: 100%; padding: 0 15px; margin: 8px 0 0; font: italic 14px/1.5 TashkeelFresco, Georgia, serif; }
+.site-shell .footer-credit a { font: inherit; }
+@media (max-width: 1450px) and (min-width: 1101px) {
+ .brand-header { grid-template-columns: 280px minmax(0,1fr); }
+ .brand-logo { padding-inline: 30px; }
+ .brand-utility { gap: 10px; }
+ .brand-utility nav { gap: 13px; }
+ .brand-utility a { font-size: 13px; }
+ .brand-utility .brand-tools { gap: 12px; }
+ .brand-primary { gap: 20px; font-size: 19px; }
+}
+@media (max-width: 1100px) {
+ .brand-header { grid-template-columns: 1fr auto; min-height: 100px; }
+ .brand-logo { justify-content: flex-start; border: 0; padding: 20px 28px; }
+ .brand-logo img { width: 170px; }
+ .brand-menu-toggle { display: flex; align-self: center; align-items: center; gap: 14px; margin-right: 28px; padding: 10px 12px; border: 0; background: #fff; color: #111; min-height: 44px; }
+ .brand-menu-icon { width: 20px; height: 12px; border-top: 1px solid; border-bottom: 1px solid; }
+ .brand-navigation { display: none; grid-column: 1 / -1; border-top: 1px solid #eee; }
+ .brand-header.menu-open .brand-navigation { display: flex; flex-direction: column; }
+ .brand-utility { flex-direction: column; padding: 24px 28px; gap: 24px; }
+ .brand-utility nav { flex-wrap: wrap; gap: 16px 24px; }
+ .brand-primary-row { order: -1; padding: 24px 28px; gap: 24px; align-items: flex-start; }
+ .brand-primary { flex-wrap: wrap; gap: 20px 26px; }
+ .brand-search form { width: min(340px, calc(100vw - 56px)); }
+ .brand-workshops > div { z-index: 2; }
+}
+@media (max-width: 900px) { :root { --page-gutter: 28px; } }
+@media (max-width: 800px) {
+ .membership-subnav .portal-links { order: 0; width: auto; flex: 1; gap: 20px; padding: 5px 0; }
+ .membership-subnav .portal-nav .wrap > button { display: none; }
+}
+@media (max-width: 600px) {
+ :root { --page-gutter: 20px; }
+ .brand-header { min-height: 88px; }
+ .brand-logo { padding: 16px 20px; }
+ .brand-logo img { width: 140px; }
+ .brand-menu-toggle { margin-right: 12px; }
+ .brand-primary-row { padding: 24px 20px; }
+ .brand-primary { gap: 20px; font-size: 20px; }
+ .brand-utility { padding: 24px 20px; }
+ .site-shell .footer-heading { padding: 23px 20px; }
+ .site-shell .footer-content { grid-template-columns: 1fr; padding: 28px 20px 0; gap: 8px; }
+ .site-shell .footer-content > div:last-child { padding-top: 0; }
+ .site-shell .footer-credit { padding: 0 20px; margin-top: 16px; }
+}
+.brand-logo img { width: 300px; }
+.site-shell .footer { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+@media (max-width: 1100px) { .brand-logo img { width: 170px; } }
+@media (max-width: 600px) { .brand-logo img { width: 140px; } }
+
+/* Keep excluded studio benefits visible for comparison, without a tick. */
+.benefit .benefit-unavailable { opacity: .5; }
+.benefit-icon-placeholder { display: block; flex: 0 0 17px; width: 17px; height: 17px; }
+
+/* Consistent comparison controls, including their focused state. */
+#compare .compare-matrix tr > :last-child { padding-right: 16px; }
+#compare .compare-matrix .matrix-package-row > * { vertical-align: middle; padding-top: 16px; padding-bottom: 16px; }
+#compare .matrix-package {
+  display: block;
+  box-sizing: border-box;
+  height: 48px;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 32px 0 12px;
+  border-radius: 0;
+  line-height: 1.4;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px 8px;
+}
+#compare .matrix-package:focus-visible { outline: 2px solid #3299cf; outline-offset: -2px; border-color: #3299cf; }
+@media (max-width: 900px) { #compare .compare-matrix { min-width: 960px; } }
