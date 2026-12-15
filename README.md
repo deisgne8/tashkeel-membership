@@ -19,6 +19,7 @@ Open http://localhost:4190/ from this project directory.
 - `index.html`: page markup, membership data and interactions
 - `styles.css`: base layout and components
 - `figma-refinement.css`: current visual refinements
+- `comparison-calendar.css`: comparison styling based on the [Tashkeel calendar](https://tashkeel.org/calendar), using white surfaces, Fresco headings, Frutiger text and fine grey dividers
 - `assets/`: local images, fonts and icons
 
 ## Deployment
