@@ -1,9 +1,9 @@
 /* Comparison section: the white, ruled layout of tashkeel.org/calendar. */
 #compare.quiet { --compare-blue: #17648d; --compare-blue-soft: #eef6fb; --compare-teal: #217466; background: #fff; color: #1a1a1a; border-color: #e5e5e5; font-family: TashkeelFrutiger, Helvetica, sans-serif; }
-#compare > .wrap > .eyebrow { color: var(--compare-blue); margin-bottom: 16px; }
+#compare > .wrap > .eyebrow { color: #6b6b6b; margin-bottom: 16px; }
 #compare .head { padding-bottom: 26px; border-bottom: 1px solid #e5e5e5; margin-bottom: 24px; }
 #compare .head h2 { display: flex; align-items: center; gap: 16px; color: #111; font: 400 clamp(30px, 2.6vw, 38px)/1.2 TashkeelFresco, Georgia, serif; letter-spacing: 0; }
-#compare .head h2::before { content: ''; width: 12px; height: 12px; flex: 0 0 12px; background: #3299cf; transform: rotate(45deg); }
+#compare .head h2::before { content: ''; width: 12px; height: 12px; flex: 0 0 12px; background: #111; transform: rotate(45deg); }
 #compare .head p { color: #333; font: 400 14px/1.6 TashkeelFrutiger, Helvetica, sans-serif; }
 #compare .compare-controls > span { color: #555; font-size: 14px; }
 #compare .compare-dropdown summary { min-height: 50px; padding: 12px 16px; background: #fff; border-color: #dcdcdc; color: #1a1a1a; font: 400 16px/1.4 TashkeelFresco, Georgia, serif; }
@@ -16,7 +16,7 @@
 #compare > .wrap > .comparison-scroll { background: #fff; scrollbar-color: #bbb #f5f5f5; }
 #compare .compare-matrix { color: #1a1a1a; font-size: 14px; line-height: 1.5; }
 #compare .compare-matrix th, #compare .compare-matrix td { border-color: #e5e5e5; padding-top: 14px; padding-bottom: 14px; }
-#compare .compare-matrix thead th { padding-top: 14px; background: var(--compare-blue-soft); color: #174d6a; font: 600 16px/1.35 TashkeelFrutiger, Helvetica, sans-serif; border-bottom-color: #b8d5e5; }
+#compare .compare-matrix thead th { padding-top: 14px; background: #fff; color: #111; font: 600 16px/1.35 TashkeelFrutiger, Helvetica, sans-serif; border-bottom-color: #ccc; }
 #compare .compare-matrix tbody th { color: #555; font-size: 13px; }
 #compare .compare-matrix tr > :first-child { background: #fff; }
 #compare .compare-matrix-caption { color: #111; font-family: TashkeelFresco, Georgia, serif; }
@@ -24,10 +24,10 @@
 #compare .compare-check { color: var(--compare-teal); }
 #compare .matrix-package { background-color: #fff; color: #1a1a1a; color-scheme: light; border-color: #d5d5d5; font-family: TashkeelFrutiger, Helvetica, sans-serif; font-size: 13px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%231a1a1a' stroke-width='1.4'/%3E%3C/svg%3E"); }
 #compare .matrix-actions button { min-height: 44px; font: 400 14px/1.4 TashkeelFrutiger, Helvetica, sans-serif; }
-#compare .matrix-actions .primary { background: var(--compare-blue); border-color: var(--compare-blue); color: #fff; }
-#compare .matrix-actions .primary:hover { background: #124d6d; border-color: #124d6d; color: #fff; }
-#compare .matrix-actions .matrix-details { background: #fff; border-color: #b8d5e5; color: var(--compare-blue); }
-#compare .matrix-actions .matrix-details:hover { background: var(--compare-blue-soft); border-color: var(--compare-blue); color: var(--compare-blue); }
+#compare .matrix-actions .primary { background: #fff; border-color: #1a1a1a; color: #1a1a1a; }
+#compare .matrix-actions .primary:hover { background: #f4f4f4; border-color: #1a1a1a; color: #111; }
+#compare .matrix-actions .matrix-details { background: #fff; border-color: #d5d5d5; color: #1a1a1a; }
+#compare .matrix-actions .matrix-details:hover { background: #f4f4f4; border-color: #777; color: #111; }
 #compare > .wrap > .note, #compare .compare-mobile-hint { color: #666; font-size: 12px; }
 #compare .compare-matrix .status-note { color: #785719; }
 @media(max-width: 900px) {
