@@ -6,6 +6,9 @@
 #compare .head h2::before { content: ''; width: 12px; height: 12px; flex: 0 0 12px; background: #111; transform: rotate(45deg); }
 #compare .head p { color: #333; font: 400 14px/1.6 TashkeelFrutiger, Helvetica, sans-serif; }
 #compare .compare-controls > span { color: #555; font-size: 14px; }
+#compare > .wrap > .compare-controls { padding-top: 24px; }
+#compare .matrix-discount-line { display: block; }
+#compare .matrix-discount-line:last-child { white-space: nowrap; }
 #compare .compare-dropdown summary { min-height: 50px; padding: 12px 16px; background: #fff; border-color: #dcdcdc; color: #1a1a1a; font: 400 16px/1.4 TashkeelFresco, Georgia, serif; }
 #compare .compare-dropdown summary:hover, #compare .compare-dropdown[open] summary { background: var(--compare-blue-soft); border-color: var(--compare-blue); box-shadow: none; }
 #compare .compare-menu { background: #fff; border-color: #ddd; border-radius: 0; box-shadow: 0 8px 20px #0000000d; padding: 0; }
