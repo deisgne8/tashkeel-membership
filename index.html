@@ -16,7 +16,7 @@
 .studio-quantities{display:grid;grid-template-columns:1fr 1fr;gap:16px}.studio-quote{margin:20px 0;font-size:14px}.studio-line,.studio-total{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #ddd}.studio-quote small{display:block;font-size:12px;font-weight:400;color:#666;margin-top:4px}.studio-total{border-bottom:0;font-weight:600}.studio-total>strong{font-size:22px;white-space:nowrap}.studio-quote .error{font-size:13px}.journeysummary .studio-total{display:block}.journeysummary .studio-total>strong{display:block;margin-top:8px}[aria-invalid="true"]{border-color:#a02222!important}@media(max-width:380px){.studio-total{display:block}.studio-total>strong{display:block;margin-top:8px}}
 
 .comparison-table tbody[hidden]{display:none}.comparison-table tbody tr:last-child>*{border-bottom:1px solid #ddd}.comparison-table .comparison-section-heading th{padding:0;position:static;width:auto;background:#f5f5f5}.comparison-toggle{display:block;width:100%;border:0;background:transparent;text-align:left;padding:15px 14px;font-size:14px;font-weight:600;line-height:1.5}.comparison-toggle:hover{background:#eaeaea}.comparison-toggle-label{display:inline-flex;align-items:center;gap:12px;position:sticky;left:14px}.comparison-toggle-icon{display:inline-block;width:16px;font-size:21px;font-weight:400;line-height:1}.comparison-toggle:focus-visible{outline:2px solid #222;outline-offset:-4px}
-</style><link rel="stylesheet" href="styles.css?v=104"><link rel="stylesheet" href="figma-refinement.css?v=115"><link rel="stylesheet" href="comparison-calendar.css?v=118"></head><body><div class="site-shell"><header class="brand-header">
+</style><link rel="stylesheet" href="styles.css?v=104"><link rel="stylesheet" href="figma-refinement.css?v=115"><link rel="stylesheet" href="comparison-calendar.css?v=217"></head><body><div class="site-shell"><header class="brand-header">
 <a class="brand-logo" href="https://tashkeel.org/" aria-label="Tashkeel home"><img src="assets/site-logo.png" alt="Tashkeel" width="300" height="126"></a>
 <button class="brand-menu-toggle" type="button" aria-expanded="false" aria-controls="brand-navigation" onclick="toggleBrandMenu()"><span>Menu</span><span class="brand-menu-icon" aria-hidden="true"></span></button>
 <div class="brand-navigation" id="brand-navigation">
@@ -142,13 +142,37 @@ function toggleComparisonSection(key){
  comparisonExpanded[key]=expanded;button.setAttribute('aria-expanded',String(expanded));
  button.querySelector('.comparison-toggle-icon').textContent=expanded?'−':'+';panel.hidden=!expanded;
 }
-function comparisonTable(entries,title=''){
+const comparisonColumnChoices={};
+function comparisonOptions(){return memberships.flatMap(m=>m.route==='clay'?clayTiers.map((tier,i)=>({id:m.id+'-tier-'+i,name:tier+' · '+m.name,m,tier:i})):[{id:m.id,name:m.name,m,tier:null}]);}
+function prepareComparisonEntries(group,tableId,defaults){
+ const tableKey=group+'-'+tableId,all=comparisonOptions();
+ if(!comparisonColumnChoices[tableKey])comparisonColumnChoices[tableKey]=defaults.map(e=>e.key);
+ return comparisonColumnChoices[tableKey].map((choice,i)=>{
+  const option=all.find(o=>o.id===choice),base=comparisonEntry(option.m,option.tier),slot=tableKey+'-column-'+i;
+  return {...base,choice,slot,key:slot,index:comparisonPackages[slot]??base.index};
+ });
+}
+function setComparisonColumn(group,tableId,column,value){
+ const tableKey=group+'-'+tableId,choices=comparisonColumnChoices[tableKey];
+ if(!choices||choices.some((choice,i)=>i!==column&&choice===value))return;
+ choices[column]=value;delete comparisonPackages[tableKey+'-column-'+column];
+ const region=document.querySelector('.comparison-scroll'),left=region.scrollLeft,y=window.scrollY;
+ renderCompare();region.scrollLeft=left;window.scrollTo(0,y);
+ document.getElementById('compare-column-'+tableKey+'-'+column)?.focus({preventScroll:true});
+}
+function comparisonMembershipIcon(m){
+ const paths={basic:'<path d="M3 11 12 4l9 7v9H3zM8 20v-6h8v6"/>',private:'<path d="M5 21V4h14v17M3 21h18M9 8h2m2 0h2M9 12h2m2 0h2M10 21v-5h4v5"/>',limited:'<path d="M5 21V4h14v17M3 21h18M9 8h6M9 12h6M10 21v-5h4v5"/>',premium:'<path d="M12 3 14.8 9l6.2.7-4.6 4.5 1.2 6.3L12 17.4l-5.6 3.1 1.2-6.3L3 9.7 9.2 9z"/>',clay:'<path d="M5 8h14l-1 9a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM7 4c0 2 2 2 2 4m4-4c0 2 2 2 2 4"/>',combined:'<path d="M3 11 12 4l9 7v9H3zM8 14h8l-.5 3.5a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2z"/>',business:'<path d="M4 21V7l8-4 8 4v14M8 11h2m4 0h2M8 15h2m4 0h2M10 21v-3h4v3"/>',parent:'<path d="M4 21V7l8-4 8 4v14M8 11h2m4 0h2M8 15h2m4 0h2M10 21v-3h4v3"/>',social:'<circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2M3 10a2 2 0 0 0 0 4m18-4a2 2 0 0 1 0 4"/>',young:'<path d="M4 20h16M6 17 16 7l3 3L9 20M15 8l2-2a2 2 0 0 1 3 3l-2 2M4 4h5M6.5 1.5v5"/>'};
+ return `<span class="matrix-membership-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${paths[m.id]||paths.basic}</svg></span>`;
+}
+function comparisonTable(entries,title='',group='',tableId='main'){
+
  const included='<span class="compare-check" role="img" aria-label="Included">✓</span>';
  const dash='<span class="matrix-dash" aria-label="Not listed">—</span>';
  const benefit=(e,pattern)=>packageBenefits(e.m,e.index).access.find(t=>pattern.test(t));
  const perk=(e,pattern)=>packageBenefits(e.m,e.index).perks.find(t=>pattern.test(t));
  const value=text=>text?esc(text):dash;
  const rows=[
+  ...([['Choose package',e=>e.options.length===1?`<span class="matrix-fixed-package">${esc(e.options[0].label)}</span>`:`<details class="compare-dropdown matrix-package-dropdown"><summary id="compare-package-${e.key}" aria-label="Package for ${esc(e.name)}: ${esc(e.options.find(o=>o.index===e.index)?.label||'Select package')}"><span>${esc(e.options.find(o=>o.index===e.index)?.label||'Select package')}</span><span class="compare-chevron" aria-hidden="true"></span></summary><div class="compare-menu" aria-label="Packages for ${esc(e.name)}">${e.options.map(o=>`<button type="button" aria-pressed="${o.index===e.index}" onclick="setComparisonPackage('${e.key}',${o.index})">${esc(o.label)}</button>`).join('')}</div></details>`]]),
   ['Package fee',e=>`<strong class="matrix-price">${money(e.m.fees[e.index][1])}</strong><span class="matrix-duration">${esc(e.m.fees[e.index][0].match(/\d+ months?/)?.[0]||e.m.fees[e.index][0])} · excluding VAT</span>`],
   ['Studio / workspace',e=>esc(e.m.group==='private'?e.m.fees[e.index][0].split(' · ')[0]+' private studio':e.m.space)],
   ['Access',e=>esc(e.m.group==='private'?'24/7 to your rented studio':e.m.id==='basic'||e.m.id==='combined'?'Shared, subject to availability':e.m.access)],
@@ -161,9 +185,9 @@ function comparisonTable(entries,title=''){
   ['Member privileges',e=>{const perks=packageBenefits(e.m,e.index).perks;return perks.length?`<details class="matrix-disclosure"><summary>Member privileges</summary>${benefitList(perks)}</details>`:dash;}],
   ['Conditions & eligibility',e=>`<details class="matrix-disclosure"><summary>Conditions &amp; eligibility</summary><div class="matrix-conditions"><strong>Who can apply</strong><p>${esc(comparisonEligibility(e.m))}</p><strong>Booking &amp; usage</strong><p>${esc(packageBenefits(e.m,e.index).note)}</p></div></details>`]
  ];
- const featureIcons={'Studio / workspace':'<path d="M3 10 12 3l9 7v10H3zM9 20v-7h6v7"/>','Access':'<path d="M5 21V5l11-2v18M3 21h18M13 12h.01"/>','Specialist studio allowance':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/>','Exhibition open calls':'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m6 17 4-4 3 3 3-3 2 2"/><circle cx="8" cy="9" r="1"/>','Workshop discount':'<path d="M3 12 12 3h7l2 2v7l-9 9z"/><circle cx="16" cy="8" r="1"/>','Shop & dining discounts':'<path d="M5 3v8m3-8v8M5 7h3M6.5 11v10M15 3v18M15 3c4 0 5 5 2 8h-2"/>','Social media feature':'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 11 6-4M9 13l6 4"/>','Included in your membership':'<circle cx="12" cy="7" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2zM4 8a2 2 0 0 0 0 4M20 8a2 2 0 0 1 0 4"/>','Member privileges':'<path d="m12 3 3 6 6 1-4.5 4.5 1 6.5-5.5-3-5.5 3 1-6.5L3 10l6-1z"/>','Conditions & eligibility':'<path d="M12 3 20 6v5c0 5-3 8-8 10-5-2-8-5-8-10V6zM8 12l3 3 5-5"/>','Explore membership':'<circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/>'};
- const row=(label,render,cls='')=>`<tr class="${cls}${['Included in your membership','Member privileges','Conditions & eligibility'].includes(label)?' matrix-content-row':''}"><th scope="row"><span class="matrix-feature-label">${featureIcons[label]?`<svg class="matrix-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${featureIcons[label]}</svg>`:''}<span>${label}</span></span></th>${entries.map(e=>`<td class="${e.m.id==='premium'?'matrix-premium-cell ':''}${e.unavailable?'matrix-unavailable-cell':''}">${e.unavailable?(label==='Package fee'?'Not available for this duration':'—'):render(e)}</td>`).join('')}</tr>`;
- return `<div class="compare-matrix-group"><table class="compare-matrix"><caption class="${title?'compare-matrix-caption':'sr-only'}">${esc(title||'Membership features and package fees')}</caption><thead><tr><th scope="col">Feature</th>${entries.map(e=>`<th scope="col" class="${e.m.id==='premium'?'matrix-premium-heading':''}"><span class="matrix-plan-name">${esc(e.name)}</span></th>`).join('')}</tr></thead><tbody>${rows.map(([label,render])=>row(label,render)).join('')}${row('Explore membership',e=>`<div class="matrix-actions"><button class="primary application-action" aria-label="Apply for ${esc(e.name)} from comparison" onclick="openApplication('${e.m.id}',${e.index})">Apply now</button><button class="matrix-details" onclick="${e.m.id==='young'?'showFamily()':`openDetails('${e.m.id}',${e.index})`}" aria-label="View details for ${esc(e.name)}">View details</button></div>`,'matrix-action-row')}</tbody></table></div>`;
+ const featureIcons={'Choose package':'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7 9 1.5 1.5L11 8M13 9h4M7 15l1.5 1.5L11 14M13 15h4"/>','Package fee':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/>','Studio / workspace':'<path d="M3 10 12 3l9 7v10H3zM9 20v-7h6v7"/>','Access':'<path d="M5 21V5l11-2v18M3 21h18M13 12h.01"/>','Specialist studio allowance':'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/>','Exhibition open calls':'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m6 17 4-4 3 3 3-3 2 2"/><circle cx="8" cy="9" r="1"/>','Workshop discount':'<path d="M3 12 12 3h7l2 2v7l-9 9z"/><circle cx="16" cy="8" r="1"/>','Shop & dining discounts':'<path d="M5 3v8m3-8v8M5 7h3M6.5 11v10M15 3v18M15 3c4 0 5 5 2 8h-2"/>','Social media feature':'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 11 6-4M9 13l6 4"/>','Included in your membership':'<circle cx="12" cy="7" r="3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2zM4 8a2 2 0 0 0 0 4M20 8a2 2 0 0 1 0 4"/>','Member privileges':'<path d="m12 3 3 6 6 1-4.5 4.5 1 6.5-5.5-3-5.5 3 1-6.5L3 10l6-1z"/>','Conditions & eligibility':'<path d="M12 3 20 6v5c0 5-3 8-8 10-5-2-8-5-8-10V6zM8 12l3 3 5-5"/>','Explore membership':'<circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5"/>'};
+ const row=(label,render,cls='')=>`<tr class="${cls}${['Package fee','Studio / workspace','Access','Specialist studio allowance'].includes(label)?' matrix-key-row':''}${['Included in your membership','Member privileges','Conditions & eligibility'].includes(label)?' matrix-content-row':''}"><th scope="row"><span class="matrix-feature-label">${featureIcons[label]?`<svg class="matrix-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${featureIcons[label]}</svg>`:''}<span>${label}</span></span></th>${entries.map(e=>`<td class="${e.m.id==='premium'?'matrix-premium-cell ':''}${e.unavailable?'matrix-unavailable-cell':''}">${e.unavailable?(label==='Package fee'?'Not available for this duration':'—'):render(e)}</td>`).join('')}</tr>`;
+ return `<div class="compare-matrix-group"><table class="compare-matrix" style="--matrix-columns:${entries.length}"><caption class="${title?'compare-matrix-caption':'sr-only'}">${esc(title||'Membership features and package fees')}</caption><thead><tr><th scope="col">Feature</th>${entries.map((e,i)=>`<th scope="col" class="${e.m.id==='premium'?'matrix-premium-heading':''}">${comparisonMembershipIcon(e.m)}<details class="compare-dropdown matrix-column-dropdown"><summary id="compare-column-${group}-${tableId}-${i}" aria-label="Membership for comparison column ${i+1}: ${esc(e.name)}"><span>${esc(e.name)}</span><span class="compare-chevron" aria-hidden="true"></span></summary><div class="compare-menu" aria-label="Membership options for column ${i+1}">${comparisonOptions().map(o=>`<button type="button" aria-pressed="${o.id===e.choice}" ${o.id!==e.choice&&entries.some(other=>other.choice===o.id)?'disabled':''} onclick="setComparisonColumn('${group}','${tableId}',${i},'${o.id}')">${esc(o.name)}</button>`).join('')}</div></details></th>`).join('')}</tr><tr class="matrix-photo-row"><th aria-hidden="true"></th>${entries.map(e=>`<th><img class="matrix-membership-photo" src="assets/${({basic:"tashkeel-workspace.jpg",private:"tashkeel-creative-studio.jpg",limited:"tashkeel-studio-making.jpg",premium:"tashkeel-membership-banner.jpg",clay:"tashkeel-studio-making.jpg",combined:"tashkeel-studio-making.jpg",business:"tashkeel-workspace.jpg",parent:"tashkeel-workspace.jpg",young:"reference-2.webp",social:"tashkeel-membership-banner.jpg"})[e.m.id]}" alt="" loading="lazy"></th>`).join('')}</tr></thead><tbody>${rows.map(([label,render])=>`<tr class="matrix-section-heading"><th scope="rowgroup" colspan="${entries.length}"><span class="matrix-feature-label">${featureIcons[label]?`<svg class="matrix-feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${featureIcons[label]}</svg>`:""}<span>${label}</span></span></th></tr>${row(label,render)}`).join('')}${row('Explore membership',e=>`<div class="matrix-actions"><button class="primary application-action" aria-label="Apply for ${esc(e.name)} from comparison" onclick="openApplication('${e.m.id}',${e.index})">Apply now</button><button class="matrix-details" onclick="${e.m.id==='young'?'showFamily()':`openDetails('${e.m.id}',${e.index})`}" aria-label="View details for ${esc(e.name)}">View details</button></div>`,'matrix-action-row')}</tbody></table></div>`;
 }
 document.addEventListener('toggle',event=>{
  const details=event.target;
@@ -173,8 +197,9 @@ document.addEventListener('toggle',event=>{
  });
 },true);
 function chooseComparison(button){const dropdown=document.getElementById('compareDropdown');document.getElementById('compareSelect').value=button.dataset.value;document.getElementById('compare-current').textContent=button.textContent;dropdown.querySelectorAll('.compare-menu button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));dropdown.open=false;renderCompare();dropdown.querySelector('summary').focus({preventScroll:true});}
-document.addEventListener('click',event=>{document.querySelectorAll('#compareDropdown, #compare-duration-dropdown, #compare-size-dropdown').forEach(dropdown=>{if(dropdown.open&&!dropdown.contains(event.target))dropdown.open=false;});});
-document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelectorAll('#compareDropdown[open], #compare-duration-dropdown[open], #compare-size-dropdown[open]').forEach(dropdown=>{dropdown.open=false;dropdown.querySelector('summary').focus();});});
+document.addEventListener('click',event=>{document.querySelectorAll('#compareDropdown, #compare-duration-dropdown, #compare-size-dropdown, .compare-package-dropdown, .matrix-package-dropdown, .matrix-column-dropdown').forEach(dropdown=>{if(dropdown.open&&!dropdown.contains(event.target))dropdown.open=false;});});
+document.addEventListener('toggle',event=>{const dropdown=event.target;if(!dropdown.open||!dropdown.matches?.('.matrix-column-dropdown, .matrix-package-dropdown')||!matchMedia('(max-width: 900px)').matches)return;const scroller=dropdown.closest('.comparison-scroll'),feature=dropdown.closest('table')?.querySelector('tr > :first-child');if(!scroller||!feature)return;const overlap=feature.getBoundingClientRect().right-dropdown.getBoundingClientRect().left+8;if(overlap>0)scroller.scrollLeft-=overlap;},true);
+document.addEventListener('keydown',event=>{if(event.key==='Escape')document.querySelectorAll('#compareDropdown[open], #compare-duration-dropdown[open], #compare-size-dropdown[open], .compare-package-dropdown[open], .matrix-package-dropdown[open], .matrix-column-dropdown[open]').forEach(dropdown=>{dropdown.open=false;dropdown.querySelector('summary').focus();});});
 let sharedStudioDuration='12';
 let sharedStudioSize='17 m²';
 function setSharedStudioSize(size){
@@ -197,16 +222,21 @@ function setSharedStudioDuration(duration){
  }
  renderCompare();document.getElementById('compare-shared-duration')?.focus({preventScroll:true});
 }
+let sharedClayDuration='1';
+function setSharedClayDuration(duration){
+ sharedClayDuration=duration;
+ for(const id of ['clay','combined'])for(let tier=0;tier<clayTiers.length;tier++){
+  const m=get(id),index=m.fees.findIndex(([label],i)=>Math.floor(i/4)===tier&&label.match(/(\d+) months?/)?.[1]===duration);
+  if(index!==-1)comparisonPackages[id+'-tier-'+tier]=index;
+ }
+ renderCompare();document.getElementById('compare-shared-duration')?.focus({preventScroll:true});
+}
 function renderCompare(){
  const group=document.getElementById('compareSelect').value;
- const entries=group==='clay'?['clay','combined'].flatMap(id=>clayTiers.map((_,tier)=>comparisonEntry(get(id),tier))):comparisonGroups[group].map(id=>comparisonEntry(get(id)));
- if(group==='studio')entries.forEach(e=>{e.unavailable=e.m.fees[e.index][0].match(/(\d+) months?/)?.[1]!==sharedStudioDuration;});
+ const tables=group==='clay'?['clay','combined'].map(id=>({id,title:get(id).name,entries:prepareComparisonEntries(group,id,clayTiers.map((_,tier)=>comparisonEntry(get(id),tier)))})):[{id:'main',title:'',entries:prepareComparisonEntries(group,'main',comparisonGroups[group].map(id=>comparisonEntry(get(id))))}];
  const packageControls=document.getElementById('comparePackageControls');
- if(group==='studio'){
-  const durations=[...new Set(entries.flatMap(e=>e.options.map(o=>o.label.match(/(\d+) months?/)?.[1]).filter(Boolean)))].sort((a,b)=>Number(a)-Number(b));
-  packageControls.innerHTML=`<div class="compare-package-control"><span id="compare-duration-label">Duration for all memberships</span><details class="compare-dropdown" id="compare-duration-dropdown"><summary id="compare-shared-duration" aria-labelledby="compare-duration-label compare-duration-current"><span id="compare-duration-current">${sharedStudioDuration} ${sharedStudioDuration==='1'?'month':'months'}</span><span class="compare-chevron" aria-hidden="true"></span></summary><div class="compare-menu" aria-label="Membership durations">${durations.map(d=>`<button type="button" aria-pressed="${d===sharedStudioDuration}" onclick="setSharedStudioDuration('${d}')">${d} ${d==='1'?'month':'months'}</button>`).join('')}</div></details></div><div class="compare-package-control"><span id="compare-size-label">Studio size</span><details class="compare-dropdown" id="compare-size-dropdown"><summary id="compare-shared-size" aria-labelledby="compare-size-label compare-size-current"><span id="compare-size-current">${sharedStudioSize}</span><span class="compare-chevron" aria-hidden="true"></span></summary><div class="compare-menu" aria-label="Studio sizes">${['17 m²','23 m²'].map(size=>`<button type="button" aria-pressed="${size===sharedStudioSize}" onclick="setSharedStudioSize('${size}')">${size}</button>`).join('')}</div></details></div>`;
- }else packageControls.innerHTML=entries.map(e=>`<label class="compare-package-control" for="compare-package-${e.key}"><span>${esc(e.name)}</span><select class="matrix-package" id="compare-package-${e.key}" onchange="setComparisonPackage('${e.key}',this.value)">${e.options.map(o=>`<option value="${o.index}" ${o.index===e.index?'selected':''}>${esc(o.label)}</option>`).join('')}</select></label>`).join('');
- document.getElementById('comparison').innerHTML=group==='clay'?['clay','combined'].map(id=>comparisonTable(entries.filter(e=>e.m.id===id),get(id).name)).join(''):comparisonTable(entries);
+ packageControls.innerHTML='';
+ document.getElementById('comparison').innerHTML=tables.map(t=>comparisonTable(t.entries,t.title,group,t.id)).join('');
 }
 
 function showHome(){if(journey&&!journey.complete&&!document.getElementById('journey').classList.contains('hidden')){try{sessionStorage.setItem(draftKey,JSON.stringify(journey));journey=null;renderResume();}catch(e){alert('Your draft could not be saved in this browser. Keep this page open and use Save & exit to try again.');return false;}}document.getElementById('journey').classList.add('hidden');document.getElementById('home').classList.remove('hidden');document.getElementById('familyPage').classList.add('hidden')}
@@ -349,8 +379,8 @@ renderGroups();renderCompare();renderResume();if(location.hash==='#young-artists
 /* Enhance native selects while keeping their values and change handlers. */
 (function(){
  function enhance(root){
-  const selects=[];if(root.nodeType===1&&root.matches('select:not(#compareSelect):not(#helpTime):not(.matrix-package)'))selects.push(root);
-  if(root.querySelectorAll)selects.push(...root.querySelectorAll('select:not(#compareSelect):not(#helpTime):not(.matrix-package)'));
+  const selects=[];if(root.nodeType===1&&root.matches('select:not(#compareSelect):not(#helpTime):not(.matrix-package):not(.matrix-column-select)'))selects.push(root);
+  if(root.querySelectorAll)selects.push(...root.querySelectorAll('select:not(#compareSelect):not(#helpTime):not(.matrix-package):not(.matrix-column-select)'));
   selects.forEach(select=>{
    if(select.dataset.enhanced || select.multiple)return;
    select.dataset.enhanced='true';
