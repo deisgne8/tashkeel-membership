@@ -274,3 +274,29 @@ body, button, input, select, textarea { font-family: var(--booking-sans); }
 @media (min-width: 801px) {
  #journey .journeysteps { border-bottom: 0; background-image: linear-gradient(#dedbd8, #dedbd8); background-repeat: no-repeat; background-size: calc(100% - 40px) 1px; background-position: center bottom; }
 }
+/* Keep membership periods readable in narrow cards at any viewport size. */
+#memberships .cardbody, #parentCards .cardbody { container-type: inline-size; }
+@container (max-width: 340px) {
+ #memberships .period-options, #parentCards .period-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+ #memberships .period-options::before, #parentCards .period-options::before { display: none; }
+ #memberships .period-options button, #parentCards .period-options button { white-space: normal; min-width: 0; }
+ #memberships .period-options button[aria-pressed=true], #parentCards .period-options button[aria-pressed=true] { background: #171717; color: #fff; }
+}
+@container (max-width: 340px) {
+ #memberships .studio-picker .studio-package-options, #parentCards .studio-picker .studio-package-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ #memberships .studio-picker .studio-package-options button, #parentCards .studio-picker .studio-package-options button { min-width: 0; }
+ #memberships .studio-picker .studio-package-options span, #parentCards .studio-picker .studio-package-options span { white-space: normal; }
+}
+#memberships .package-picker .package-fixed,
+#memberships .package-picker select,
+#memberships .package-picker .t-select-trigger,
+#parentCards .package-picker .package-fixed,
+#parentCards .package-picker select,
+#parentCards .package-picker .t-select-trigger { font: 400 14px/1.45 TashkeelFrutiger, sans-serif; letter-spacing: normal; }
+/* Use the same typeface across all membership card content and controls. */
+#memberships .membership .cardbody,
+#memberships .membership .cardbody button,
+#memberships .membership .cardbody select,
+#parentCards .membership .cardbody,
+#parentCards .membership .cardbody button,
+#parentCards .membership .cardbody select { font-family: TashkeelFrutiger, sans-serif; }
