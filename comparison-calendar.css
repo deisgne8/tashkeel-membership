@@ -519,3 +519,11 @@
  #memberships .membership[data-membership="parent"] .period-options button,
  #parentCards .membership[data-membership="parent"] .period-options button { font-size: 12px; }
 }
+#memberships .membership[data-membership="parent"] .fee-period,
+#parentCards .membership[data-membership="parent"] .fee-period { color: #444; font-weight: 400; }
+#memberships .membership[data-membership="parent"] .fee-period,
+#parentCards .membership[data-membership="parent"] .fee-period { color: #444; font-weight: 400; background: #f0efec; padding: 2px 5px; border-radius: 2px; }
+#memberships .membership[data-membership="parent"] .fee-period,
+#parentCards .membership[data-membership="parent"] .fee-period { font-weight: 500; }
+#memberships .membership[data-membership="parent"] .fee-period,
+#parentCards .membership[data-membership="parent"] .fee-period { background: transparent; padding: 0; border-radius: 0; }
